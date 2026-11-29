@@ -1,12 +1,10 @@
 # 1-qismni haqiqiy 3D multfilmga aylantirish: amaliy yo'l
 
-## Asosiy qaror: InVideo o'rniga Kling + haqiqiy ovoz
+## Asosiy vosita
 
-InVideo AI asosan stok videolar va diktor ovozi bilan ishlaydi. Bu serialga kerak bo'lgan ikki narsani ta'minlashi qiyin:
-1. bir xil 3D qahramonni har kadrda saqlash;
-2. o'zbekcha dialogda lab harakatining ovozga mos kelishi.
+Foydalanuvchi InVideo kreditlarini sotib olgan, shuning uchun asosiy vosita **InVideo AI** bo'ladi. Uning ichki agenti Kling, Veo, Seedance kabi modellar bilan ishlaydi va qahramon izchilligini reference rasmlar orqali saqlaydi. Batafsil ish tartibi: `ishlab-chiqarish/invideo-rol.md`.
 
-Oldingi urinishlarda video fayli qaytmagan. Shuning uchun asosiy vosita sifatida **Kling AI** tavsiya etiladi: unda reference rasm, image-to-video va Lip Sync bir joyda bor.
+**Kling AI** zaxira variant sifatida qoladi: InVideo'da lab moslash yoki izchillik ishlamasa, o'sha kadrlar Kling'da qilinadi.
 
 ## Vositalar va narx (2026-yil noyabr holati, to'lovdan oldin saytdan tekshiring)
 
