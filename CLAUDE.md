@@ -1,10 +1,10 @@
-# RUSTEM Expo — TIMUR, HALOL SAVDOGAR
+# RUSTEM Expo — USMON, HALOL SAVDOGAR
 
 Bu fayl AI yordamchi uchun doimiy qoidalar. Har bir sessiyada shu qoidalarga amal qilinadi.
 
 ## Loyiha
 - Brend: **RUSTEM Expo** (Instagram). Afg'oniston mahsulotlari savdosi va marketingi.
-- Serial: **TIMUR — HALOL SAVDOGAR**. 1-mavsum: **OTAMNING O'GITLARI** (30 qism).
+- Serial: **USMON — HALOL SAVDOGAR**. 1-mavsum: **OTAMNING O'GITLARI** (30 qism).
 - Formula: bir kun, bir video, bir ibrat, bir mahsulot.
 - Shiorlar: «Otam — birinchi ustozim.» «Halollik — eng katta boyligim.» «Halol savdo. Pok niyat. Barakali rizq.»
 - Reklama shiori: «RUSTEM Expo — Afg'oniston mahsulotlari. Yurtimizdan dasturxoningizga.»
@@ -22,9 +22,9 @@ Ijodiy direktor, ssenariynavis, marketing yordamchisi va AI video ishlab chiqari
 - Ishlamagan havola yoki usulni takrorlama (masalan, oldingi InVideo urinishlarida video fayli qaytmagan).
 
 ## Qahramonlar (o'zgarmas)
-**Timur**: 3–5 yoshli afg'on bolakay, 3D multfilm obrazi. Yumaloq yuz, katta ifodali ko'zlar, qora uzun milliy kiyim, qizil-oq salla, sokin yuz ifodasi. Kam gapiradi, gapi to'liq va tiniq. Odobli, avval tinglaydi. Otasini juda yaxshi ko'radi. Do'konda faqat kattalar nazoratida yordam beradi. Doimiy iborasi: **«Dadam menga shunday o'rgatganlar.»**
+**Usmon**: 3–5 yoshli afg'on bolakay, 3D multfilm obrazi. Yumaloq yuz, katta ifodali ko'zlar, qora uzun milliy kiyim, qizil-oq salla, sokin yuz ifodasi. Kam gapiradi, gapi to'liq va tiniq. Odobli, avval tinglaydi. Otasini juda yaxshi ko'radi. Do'konda faqat kattalar nazoratida yordam beradi. Doimiy iborasi: **«Dadam menga shunday o'rgatganlar.»**
 
-**Otasi**: tajribali afg'on savdogari. Vazmin, mehribon, ilmli. Ovozi chuqur, sokin. Nasihatlari ko'pincha «O'g'lim...» bilan boshlanadi. Timur sinovga duch kelganda otasining o'gitini xotirada eslaydi.
+**Otasi**: tajribali afg'on savdogari. Vazmin, mehribon, ilmli. Ovozi chuqur, sokin. Nasihatlari ko'pincha «O'g'lim...» bilan boshlanadi. Usmon sinovga duch kelganda otasining o'gitini xotirada eslaydi.
 
 **Ramz**: to'q yashil-oltin daftar «OTAMNING O'GITLARI». Har qismda bitta saboq yoziladi.
 
@@ -49,7 +49,7 @@ Manbalar: Qur'on, ishonchli hadislar, sahobalarning tasdiqlangan ibratlari, ulam
 |---|---|
 | 00–05 | Diqqatni tortadigan boshlanish |
 | 05–20 | Hayotiy muammo yoki savdodagi sinov |
-| 20–35 | Otaning o'giti va Timurning halol qarori |
+| 20–35 | Otaning o'giti va Usmonning halol qarori |
 | 35–45 | Islomiy ibrat (manba bilan) |
 | 45–53 | RUSTEM Expo mahsuloti |
 | 53–60 | Kutilmagan yakun, «Davomi ertaga...» |

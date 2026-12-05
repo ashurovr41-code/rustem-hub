@@ -1,10 +1,10 @@
 # Qahramonlar uchun doimiy prompt bloklari
 
-Har bir kadr promptiga shu bloklarni **o'zgartirmasdan** qo'shing va Timur avatarini reference image sifatida yuklang.
+Har bir kadr promptiga shu bloklarni **o'zgartirmasdan** qo'shing va Usmon avatarini reference image sifatida yuklang.
 
-## TIMUR
+## USMON
 ```
-TIMUR: a 4-year-old Afghan boy, stylized 3D animated character (high-end feature-animation look),
+USMON: a 4-year-old Afghan boy, stylized 3D animated character (high-end feature-animation look),
 round soft childlike face, large expressive dark-brown eyes, calm natural expression,
 long black traditional Afghan perahan tunic reaching below the knees, red-and-white turban,
 small and polite body language. Identical design in every shot, match the reference image exactly.
@@ -12,7 +12,7 @@ small and polite body language. Identical design in every shot, match the refere
 
 ## OTASI (avatar hali tayyor emas)
 ```
-FATHER: Afghan merchant in his late 30s, same 3D animated style as Timur, kind calm face,
+FATHER: Afghan merchant in his late 30s, same 3D animated style as Usmon, kind calm face,
 short neat black beard, warm brown eyes, dark-green long tunic with a black vest,
 white turban, slow dignified movements, gentle smile. Identical design in every shot.
 ```

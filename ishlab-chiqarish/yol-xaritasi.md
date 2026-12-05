@@ -23,13 +23,13 @@ Kling'da bir klip necha kredit turishi model, sifat va davomiylikka bog'liq. Shu
 ## Ovoz bo'yicha tavsiya
 AI bola ovozlari o'zbek tilida hali tabiiy chiqmaydi. Eng arzon va eng sifatli yo'l:
 - **Ota va hikoyachi:** sokin ovozli kattalarni telefonga yozib olish (jim xonada, 20 sm masofadan).
-- **Timur:** bola ovozi (ota-onaning yozma roziligi bilan) yoki kattalar ovozini ElevenLabs Voice Changer orqali bolanikiga o'xshatish.
-- Har bir replika alohida faylga yoziladi: `k2-mijoz.m4a`, `k5-timur.m4a` va hokazo.
+- **Usmon:** bola ovozi (ota-onaning yozma roziligi bilan) yoki kattalar ovozini ElevenLabs Voice Changer orqali bolanikiga o'xshatish.
+- Har bir replika alohida faylga yoziladi: `k2-mijoz.m4a`, `k5-usmon.m4a` va hokazo.
 
 ## Ish tartibi (1-qism, taxminan 3 soat; keyingi qismlarga 1–1,5 soat)
 
 **1-qadam. Kadrlar (Kling Image)**
-- Timur avatarini reference qilib yuklang.
+- Usmon avatarini reference qilib yuklang.
 - `mavsum-1/01-...md` dagi 9 ta prompt bo'yicha 9 ta boshlang'ich kadr yarating.
 - **Otaning avatari:** 4-kadrni birinchi qiling. Eng yaxshi chiqqan rasmni otaning doimiy reference'i sifatida saqlang.
 
@@ -49,7 +49,7 @@ AI bola ovozlari o'zbek tilida hali tabiiy chiqmaydi. Eng arzon va eng sifatli y
 - Eksport: 1080×1920, 30 fps.
 
 **5-qadam. Sifat nazorati (12:00)**
-- Timurning salla va kiyimi har kadrda bir xilmi?
+- Usmonning salla va kiyimi har kadrda bir xilmi?
 - Lab harakati ovozga mosmi?
 - Manba to'g'ri yozilganmi?
 - Ekranda ortiqcha yoki noto'g'ri yozuv yo'qmi?
