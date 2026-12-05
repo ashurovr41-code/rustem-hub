@@ -15,7 +15,7 @@ Rasmiy hisob-kitobga ko'ra bitta yaroqli kadr uchun o'rtacha **3 marta** generat
 Yangi loyiha oching va quyidagi matnni agentga **birinchi xabar** sifatida yuboring:
 
 ```
-ROLE: You are the creative producer of "TIMUR — THE HONEST MERCHANT", a 3D animated
+ROLE: You are the creative producer of "USMON — THE HONEST MERCHANT", a 3D animated
 Instagram Reels series by the brand RUSTEM Expo. Season 1: "My Father's Advice".
 
 CREDIT RULES (most important):
@@ -36,9 +36,9 @@ bazaar ambience. Dialogue is in Uzbek; keep my Uzbek lines exactly as written,
 do not translate or rewrite them. No on-screen text unless I ask.
 
 CHARACTERS (must look identical in every shot):
-- TIMUR: 4-year-old Afghan boy, round childlike face, large expressive dark-brown eyes,
+- USMON: 4-year-old Afghan boy, round childlike face, large expressive dark-brown eyes,
   calm natural expression, long black traditional Afghan tunic, red-and-white turban.
-  Use the uploaded Timur image as the locked reference.
+  Use the uploaded Usmon image as the locked reference.
 - FATHER: Afghan merchant in his late 30s, kind calm face, short neat black beard,
   dark-green long tunic with black vest, white turban, slow dignified movements.
 - SETTING: small family dried-fruit shop in a traditional bazaar of Mazar-i-Sharif,
@@ -48,24 +48,24 @@ CHARACTERS (must look identical in every shot):
 STRICT CONTENT RULES:
 - Never depict the Prophet Muhammad (peace be upon him) or any of his companions in any
   form. Religious lessons are narration only.
-- Timur only helps in the shop under his father's supervision.
+- Usmon only helps in the shop under his father's supervision.
 
 Confirm you understand, then wait for my first task. Do not generate anything yet.
 ```
 
 ## 2-qadam. Qahramonlarni qulflash (faqat rasm)
-Timur avatarini yuklang, keyin yozing:
+Usmon avatarini yuklang, keyin yozing:
 ```
-Create a character sheet for TIMUR from the uploaded reference as a 4-option image grid:
+Create a character sheet for USMON from the uploaded reference as a 4-option image grid:
 front view, 3/4 view, side view, full body. Keep the face, eyes, tunic and red-and-white
 turban exactly as in the reference. Image only, no video.
 ```
-Eng yaxshisini tanlang va yozing: `Lock option N as the TIMUR reference for all future shots.`
+Eng yaxshisini tanlang va yozing: `Lock option N as the USMON reference for all future shots.`
 
 Keyin otasi uchun:
 ```
-Create a character sheet for FATHER as a 4-option image grid, same 3D style as TIMUR:
-front, 3/4, side, full body, plus one image of FATHER and TIMUR standing together.
+Create a character sheet for FATHER as a 4-option image grid, same 3D style as USMON:
+front, 3/4, side, full body, plus one image of FATHER and USMON standing together.
 Image only.
 ```
 Va muhit uchun:
@@ -86,7 +86,7 @@ recommend. Flag any shot likely to fail. Do not generate yet.
 ## 4-qadam. Har bir kadr uchun avval boshlang'ich rasm
 ```
 Generate start-frame images for segment 1 (shots 1–3) as image grids, using the locked
-TIMUR, FATHER and SETTING references.
+USMON, FATHER and SETTING references.
 ```
 Rasmlarni tasdiqlagandan keyingina videoga o'ting.
 

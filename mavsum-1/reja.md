@@ -33,4 +33,4 @@
 | 29 | Shukronalik | mevalar | — |
 | 30 | Haqiqiy boylik | mavsum finali | — |
 
-Eslatma: 2-qismda mijoz Timurga «OTAMNING O'GITLARI» daftarini sovg'a qiladi. Shu qismdan boshlab har bir saboq daftarga yoziladi.
+Eslatma: 2-qismda mijoz Usmonga «OTAMNING O'GITLARI» daftarini sovg'a qiladi. Shu qismdan boshlab har bir saboq daftarga yoziladi.
