@@ -1,736 +1,371 @@
 <!DOCTYPE html>
-<html lang="uz">
+<html lang="uz" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RUSTEM Expo — Afg'oniston mahsulotlari</title>
-<meta name="description" content="RUSTEM Expo — Afg'oniston mahsulotlari. Yurtimizdan dasturxoningizga. Quritilgan mevalar, yong'oqlar, za'faron, asal va hunarmandchilik buyumlari.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A2A20">
+<title data-i18n="meta.title">RUSTEM Expo — Afg'oniston mahsulotlari</title>
+<meta name="description" content="RUSTEM Expo: Afg'onistonning quritilgan mevalari, yong'oqlari, ziravorlari va hunarmandchilik buyumlari. Chakana va ulgurji savdo.">
+<meta property="og:title" content="RUSTEM Expo — From our land to your table">
+<meta property="og:description" content="Selected products of Afghanistan. Retail and wholesale partnership.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/emblem.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --green:#0f3d2e; --green-2:#165440; --green-3:#e7efe9;
-  --gold:#c9a14a; --gold-2:#e3c27a; --gold-3:#f6ecd4;
-  --black:#14140f; --ink:#2a2a24; --muted:#6f6c60;
-  --cream:#faf6ec; --card:#fffdf7; --line:#e8e0cc;
-  --r:16px; --shadow:0 10px 30px -12px rgba(15,61,46,.25);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--green);line-height:1.2}
-a{color:inherit;text-decoration:none}
-button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
-img{max-width:100%;display:block}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.section{padding:84px 0}
-.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-.sec-head{text-align:center;max-width:640px;margin:0 auto 44px}
-.sec-head h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:8px 0 12px}
-.sec-head p{color:var(--muted)}
-.ornament{display:block;width:72px;height:10px;margin:14px auto 0;background:
-  radial-gradient(circle,var(--gold) 3px,transparent 3.5px) center/18px 10px repeat-x}
-
-/* Buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:600;transition:.2s;min-height:48px}
-.btn-gold{background:var(--gold);color:var(--black)}
-.btn-gold:hover{background:var(--gold-2);transform:translateY(-2px)}
-.btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
-.btn-ghost:hover{background:rgba(255,255,255,.1)}
-.btn-green{background:var(--green);color:#fff}
-.btn-green:hover{background:var(--green-2)}
-.btn-tg{background:#229ED9;color:#fff}
-.btn-wa{background:#25D366;color:#0b2e1a}
-.btn-line{border:1.5px solid var(--line);background:#fff;color:var(--green)}
-.btn-block{width:100%}
-.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
-
-/* Header */
-header{position:sticky;top:0;z-index:50;background:rgba(15,61,46,.96);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid rgba(201,161,74,.35)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;font-family:"Playfair Display",serif;font-size:1.35rem;font-weight:700;letter-spacing:.04em}
-.logo-mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--gold),#9c7a2c);display:grid;place-items:center;color:var(--green);font-weight:800;font-size:1.1rem}
-.logo small{display:block;font-family:Inter,sans-serif;font-size:.62rem;letter-spacing:.24em;color:var(--gold-2);font-weight:600;margin-top:-4px}
-.menu{display:flex;gap:26px;font-size:.93rem;font-weight:500}
-.menu a{opacity:.85}.menu a:hover{opacity:1;color:var(--gold-2)}
-.nav-actions{display:flex;gap:8px}
-.icon-btn{position:relative;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.08);transition:.2s}
-.icon-btn:hover{background:rgba(255,255,255,.16)}
-.icon-btn svg{width:22px;height:22px}
-.badge{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--gold);color:var(--black);font-size:.72rem;font-weight:700;display:grid;place-items:center}
-.badge[data-n="0"]{display:none}
-.burger{display:none}
-@media(max-width:900px){.menu{display:none}.burger{display:grid}}
-.mobile-menu{display:none;flex-direction:column;padding:8px 20px 18px;gap:4px;background:var(--green)}
-.mobile-menu a{padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.08)}
-.mobile-menu.open{display:flex}
-
-/* Hero */
-.hero{position:relative;overflow:hidden;color:#fff;background:
-  radial-gradient(1200px 500px at 85% -10%,rgba(201,161,74,.35),transparent 60%),
-  radial-gradient(700px 400px at -10% 110%,rgba(201,161,74,.18),transparent 60%),
-  linear-gradient(160deg,#0f3d2e 0%,#0a2a20 60%,#14140f 100%)}
-.hero::before{content:"";position:absolute;inset:0;opacity:.08;background-image:
-  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23e3c27a' stroke-width='1.2'%3E%3Cpath d='M40 4l10 26 26 10-26 10-10 26-10-26L4 40l26-10z'/%3E%3Ccircle cx='40' cy='40' r='8'/%3E%3C/g%3E%3C/svg%3E")}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:96px 0 104px}
-.hero h1{color:#fff;font-size:clamp(2.2rem,5.4vw,3.9rem);margin:14px 0 18px}
-.hero h1 em{font-style:normal;color:var(--gold-2)}
-.hero p.lead{font-size:1.12rem;opacity:.85;max-width:540px}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.hero-stats{display:flex;gap:32px;margin-top:44px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12)}
-.hero-stats b{display:block;font-family:"Playfair Display",serif;font-size:1.7rem;color:var(--gold-2)}
-.hero-stats span{font-size:.85rem;opacity:.7}
-.hero-art{position:relative;aspect-ratio:1;max-width:440px;margin-left:auto;width:100%}
-.hero-art .ring{position:absolute;inset:0;border-radius:50%;border:1.5px dashed rgba(227,194,122,.45);animation:spin 60s linear infinite}
-.hero-art .disc{position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle at 30% 30%,#1d6b50,#0f3d2e 70%);box-shadow:0 30px 80px -20px rgba(0,0,0,.6),inset 0 0 0 6px rgba(201,161,74,.4);display:grid;place-items:center}
-.hero-art .disc span{font-size:clamp(4rem,12vw,7rem);filter:drop-shadow(0 10px 18px rgba(0,0,0,.35))}
-.chip{position:absolute;background:var(--card);color:var(--green);border-radius:999px;padding:10px 16px;font-weight:600;font-size:.88rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:8px;white-space:nowrap}
-.chip.c1{top:6%;left:-2%}.chip.c2{bottom:14%;left:-8%}.chip.c3{top:42%;right:-4%}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr;padding:64px 0 72px}.hero-art{max-width:300px;margin:8px auto 0}.chip.c2{left:0}.chip.c3{right:0}}
-
-/* About */
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.about-card{background:var(--green);color:#fff;border-radius:24px;padding:40px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
-.about-card::after{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;border:30px solid rgba(201,161,74,.15)}
-.about-card blockquote{font-family:"Playfair Display",serif;font-size:1.6rem;line-height:1.35;color:var(--gold-2)}
-.about-card p{opacity:.8;margin-top:16px}
-.about-text h2{font-size:clamp(1.8rem,4vw,2.5rem);margin:8px 0 18px}
-.about-text p{color:var(--muted);margin-bottom:14px}
-.checks{list-style:none;margin-top:20px;display:grid;gap:10px}
-.checks li{display:flex;gap:12px;align-items:flex-start}
-.checks li::before{content:"✓";flex:0 0 24px;height:24px;border-radius:50%;background:var(--gold-3);color:var(--green);font-weight:700;display:grid;place-items:center;font-size:.8rem;margin-top:2px}
-@media(max-width:900px){.about-grid{grid-template-columns:1fr;gap:32px}}
-
-/* Values */
-.values{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.value-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.value{padding:28px 24px;border-radius:var(--r);background:var(--cream);border:1px solid var(--line);transition:.25s}
-.value:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--gold-2)}
-.value .ic{width:52px;height:52px;border-radius:14px;background:var(--green);color:var(--gold-2);display:grid;place-items:center;font-size:1.5rem;margin-bottom:16px}
-.value h3{font-size:1.2rem;margin-bottom:6px}
-.value p{color:var(--muted);font-size:.94rem}
-@media(max-width:980px){.value-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.value-grid{grid-template-columns:1fr}}
-
-/* Catalog */
-.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:28px}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
-.tabs::-webkit-scrollbar{display:none}
-.tab{white-space:nowrap;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:500;font-size:.92rem;color:var(--ink);transition:.2s;min-height:44px}
-.tab:hover{border-color:var(--gold)}
-.tab.active{background:var(--green);border-color:var(--green);color:#fff}
-.search{position:relative;flex:0 1 300px}
-.search input{width:100%;padding:12px 16px 12px 44px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:inherit;min-height:46px}
-.search input:focus{outline:none;border-color:var(--gold)}
-.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:18px;color:var(--muted)}
-@media(max-width:700px){.search{flex:1 1 100%;order:-1}}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
-.card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
-.thumb{position:relative;aspect-ratio:4/3;display:grid;place-items:center;font-size:4.2rem}
-.thumb img{width:100%;height:100%;object-fit:cover}
-.tag{position:absolute;left:12px;top:12px;font-size:.72rem;font-weight:600;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.9);color:var(--green)}
-.fav{position:absolute;right:10px;top:10px;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;transition:.2s;color:#9a9583}
-.fav:hover{transform:scale(1.08)}
-.fav svg{width:20px;height:20px}
-.fav.on{color:#c0392b}
-.fav.on svg{fill:currentColor}
-.card-body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:1.18rem;margin-bottom:4px}
-.card .desc{font-size:.9rem;color:var(--muted);flex:1}
-.price{margin:14px 0 14px;display:flex;align-items:baseline;justify-content:space-between;gap:8px}
-.price b{font-size:1.08rem;color:var(--green)}
-.price span{font-size:.82rem;color:var(--muted)}
-.price .ask{font-size:.9rem;font-weight:600;color:var(--gold)}
-.buy{display:flex;gap:8px}
-.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;background:#fff}
-.qty button{width:38px;height:44px;font-size:1.15rem;color:var(--green)}
-.qty input{width:44px;text-align:center;border:0;font:inherit;font-weight:600;background:transparent;-moz-appearance:textfield}
-.qty input::-webkit-inner-spin-button{display:none}
-.buy .btn{flex:1;padding:10px 14px;font-size:.92rem}
-.empty{grid-column:1/-1;text-align:center;padding:48px 20px;color:var(--muted)}
-.note{margin-top:22px;text-align:center;font-size:.84rem;color:var(--muted)}
-
-/* Series */
-.series{background:linear-gradient(135deg,var(--black),#1f2a20);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center;position:relative;overflow:hidden}
-.series .book{width:170px;aspect-ratio:3/4;border-radius:6px 14px 14px 6px;background:linear-gradient(135deg,#165440,#0f3d2e);box-shadow:inset 8px 0 0 rgba(0,0,0,.25),0 25px 50px -15px rgba(0,0,0,.7);border:2px solid var(--gold);display:grid;place-items:center;text-align:center;padding:18px;font-family:"Playfair Display",serif;color:var(--gold-2);font-size:1rem;line-height:1.3;transform:rotate(-4deg)}
-.series h2{color:#fff;font-size:clamp(1.6rem,3.6vw,2.3rem);margin:8px 0 14px}
-.series p{opacity:.78;max-width:560px}
-.series .quote{margin-top:18px;font-family:"Playfair Display",serif;font-size:1.2rem;color:var(--gold-2)}
-.series .btn{margin-top:24px}
-@media(max-width:760px){.series{grid-template-columns:1fr;padding:36px 24px;text-align:center}.series .book{margin:0 auto;width:140px}.series p{margin:0 auto}}
-
-/* Steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
-.step{position:relative;padding:28px 22px 24px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
-.step::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:22px;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--black);font-weight:700;display:grid;place-items:center}
-.step h3{font-size:1.08rem;margin:8px 0 6px}
-.step p{font-size:.92rem;color:var(--muted)}
-@media(max-width:900px){.steps{grid-template-columns:1fr 1fr;row-gap:34px}}
-@media(max-width:520px){.steps{grid-template-columns:1fr}}
-
-/* Contact */
-.contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.contact{padding:24px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:6px;transition:.2s}
-a.contact:hover{border-color:var(--gold);box-shadow:var(--shadow)}
-.contact .ic{font-size:1.6rem}
-.contact b{color:var(--green)}
-.contact span{color:var(--muted);font-size:.92rem;word-break:break-word}
-@media(max-width:900px){.contact-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.contact-grid{grid-template-columns:1fr}}
-
-footer{background:var(--black);color:rgba(255,255,255,.7);padding:44px 0 90px;text-align:center;font-size:.9rem}
-footer .logo{justify-content:center;color:#fff;margin-bottom:12px}
-footer .motto{color:var(--gold-2);font-family:"Playfair Display",serif;font-size:1.1rem;margin-bottom:8px}
-
-/* Drawer */
-.overlay{position:fixed;inset:0;background:rgba(10,20,15,.55);opacity:0;pointer-events:none;transition:.25s;z-index:80}
-.overlay.show{opacity:1;pointer-events:auto}
-.drawer{position:fixed;top:0;right:0;height:100%;width:min(440px,100%);background:var(--cream);z-index:90;transform:translateX(100%);transition:transform .3s ease;display:flex;flex-direction:column;box-shadow:-20px 0 50px rgba(0,0,0,.2)}
-.drawer.show{transform:none}
-.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;background:var(--green);color:#fff}
-.drawer-head h3{color:#fff;font-size:1.3rem}
-.drawer-head .icon-btn{background:rgba(255,255,255,.12)}
-.drawer-body{flex:1;overflow-y:auto;padding:18px 20px}
-.drawer-foot{padding:16px 20px;border-top:1px solid var(--line);background:#fff}
-.line-item{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--line)}
-.line-item .mini{width:56px;height:56px;border-radius:12px;display:grid;place-items:center;font-size:1.8rem;overflow:hidden}
-.line-item .mini img{width:100%;height:100%;object-fit:cover}
-.line-item h4{font-size:.98rem;color:var(--green)}
-.line-item small{color:var(--muted)}
-.line-item .qty button{width:32px;height:36px}
-.line-item .qty input{width:34px}
-.rm{font-size:.8rem;color:#b0402f;margin-top:2px}
-.total{display:flex;justify-content:space-between;font-weight:600;margin:6px 0 12px}
-.form{display:grid;gap:12px;margin-top:18px}
-.form label{font-size:.85rem;font-weight:600;color:var(--green)}
-.form input,.form textarea{width:100%;margin-top:4px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font:inherit;min-height:46px}
-.form input:focus,.form textarea:focus{outline:none;border-color:var(--gold)}
-.form .err{border-color:#c0392b}
-.send-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.small-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:10px}
-.drawer-empty{text-align:center;color:var(--muted);padding:60px 10px}
-.drawer-empty div{font-size:3rem;margin-bottom:8px}
-
-/* Mobile bottom bar */
-.bottom-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:10px}
-.bottom-bar .btn{flex:1;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-@media(max-width:700px){.bottom-bar{display:flex}}
-
-.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--black);color:#fff;padding:12px 20px;border-radius:999px;font-size:.92rem;opacity:0;transition:.3s;z-index:100;pointer-events:none;white-space:nowrap}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-.reveal{opacity:0;transform:translateY(18px);transition:.6s ease}
-.reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
 </head>
 <body>
 
-<header>
-  <div class="wrap nav">
-    <a href="#top" class="logo"><span class="logo-mark">R</span><span>RUSTEM<small>EXPO</small></span></a>
-    <nav class="menu">
-      <a href="#biz">Biz haqimizda</a>
-      <a href="#katalog">Mahsulotlar</a>
-      <a href="#tartib">Buyurtma tartibi</a>
-      <a href="#serial">Timur seriali</a>
-      <a href="#aloqa">Aloqa</a>
+<!-- ============ SVG kutubxonasi: emblema va ikonkalar ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1D99A"/><stop offset=".5" stop-color="#C9A14A"/><stop offset="1" stop-color="#9C7A2C"/></linearGradient>
+    <pattern id="girih" width="60" height="60" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#E3C27A" stroke-width="1"><path d="M30 2l8 20 20 8-20 8-8 20-8-20-20-8 20-8z"/><path d="M30 14l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/><circle cx="30" cy="30" r="4"/><path d="M0 0l10 10M60 0 50 10M0 60l10-10M60 60 50 50"/></g>
+    </pattern>
+  </defs>
+  <!-- Emblema: peshtoq + tog'lar + daryo + sakkiz qirrali yulduz -->
+  <symbol id="emblem" viewBox="0 0 64 64">
+    <rect x="1" y="1" width="62" height="62" rx="16" fill="#0F3D2E"/>
+    <rect x="4" y="4" width="56" height="56" rx="13" fill="none" stroke="url(#gGold)" stroke-width="1.2" opacity=".7"/>
+    <path d="M16 54V30a16 16 0 0 1 32 0v24" fill="none" stroke="url(#gGold)" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M20 46l7-10 5 6 4-5 8 9" fill="none" stroke="url(#gGold)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M19 51c4-2.5 8-2.5 13 0s9 2.5 13 0" fill="none" stroke="#7FB6D9" stroke-width="2" stroke-linecap="round"/>
+    <path d="M32 13l2.2 4.1 4.6.4-3.5 3 1.1 4.5L32 22.6 27.6 25l1.1-4.5-3.5-3 4.6-.4z" fill="url(#gGold)"/>
+  </symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 7h12l1 14H5z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></g></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.8 5.8 3.8 9s-1.2 6.2-3.8 9c-2.6-2.8-3.8-5.8-3.8-9S9.4 5.8 12 3z"/></g></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 21V10a8 8 0 0 1 16 0v11zM10 21v-5a2 2 0 0 1 4 0v5"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></g></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12l4-4 4 2 3-2 4 1 5 3"/><path d="M6 8l-2 7 5 4 4-1 6-5"/><path d="M10 14l2 2M12 12l3 3"/></g></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5z"/><path d="M12 6v14"/></g></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14M12 5l-7 2M12 5l7 2"/><path d="M2.5 14 5 7l2.5 7a2.5 2.5 0 0 1-5 0zM16.5 14 19 7l2.5 7a2.5 2.5 0 0 1-5 0z"/></g></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C4 11 9 5 20 4c0 10-5 16-13 15"/><path d="M5 19c3-5 6-8 10-10"/></g></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 20a5.5 5.5 0 0 1 11 0M14 15.5a4.5 4.5 0 0 1 7.5 3.5"/></g></symbol>
+  <symbol id="i-bridge" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16h20M4 16v4M20 16v4"/><path d="M3 16c3-8 15-8 18 0"/><path d="M8 11.5V16M12 10v6M16 11.5V16"/></g></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></g></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></g></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></g></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M21 3 3 10.5l7 2.5 2.5 7z M10 13l11-10"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
+
+<!-- ============ Yuqori menyu ============ -->
+<header class="topbar" id="topbar">
+  <div class="wrap">
+    <a href="#home" class="brand" aria-label="RUSTEM Expo">
+      <svg><use href="#emblem"/></svg>
+      <span class="brand-name">RUSTEM<small>EXPO</small></span>
+    </a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#home" data-i18n="nav.home">Bosh sahifa</a>
+      <a href="#about" data-i18n="nav.about">Biz haqimizda</a>
+      <a href="#catalog" data-i18n="nav.catalog">Katalog</a>
+      <a href="#partners" data-i18n="nav.partners">Hamkorlik</a>
+      <a href="kutubxona/" data-i18n="nav.library">Kutubxona</a>
     </nav>
-    <div class="nav-actions">
-      <button class="icon-btn" id="openFav" aria-label="Yoqtirganlarim">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
-        <span class="badge" id="favBadge" data-n="0">0</span>
-      </button>
-      <button class="icon-btn" id="openCart" aria-label="Savat">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-        <span class="badge" id="cartBadge" data-n="0">0</span>
-      </button>
-      <button class="icon-btn burger" id="burger" aria-label="Menyu">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-      </button>
+    <div class="tools">
+      <div class="lang-wrap">
+        <button class="lang-btn" id="langBtn" aria-haspopup="menu" aria-expanded="false" data-i18n-aria="nav.lang">
+          <svg><use href="#i-globe"/></svg><span data-lang-current>UZ</span>
+        </button>
+        <div class="lang-menu" id="langMenu" role="menu"></div>
+      </div>
+      <button class="icon-btn hide-sm" data-open="fav" data-i18n-aria="nav.fav"><svg><use href="#i-heart"/></svg><span class="badge" data-badge="fav" data-n="0">0</span></button>
+      <button class="icon-btn hide-sm" data-open="cart" data-i18n-aria="nav.cart"><svg><use href="#i-bag"/></svg><span class="badge" data-badge="cart" data-n="0">0</span></button>
     </div>
   </div>
-  <nav class="mobile-menu" id="mobileMenu">
-    <a href="#biz">Biz haqimizda</a>
-    <a href="#katalog">Mahsulotlar</a>
-    <a href="#tartib">Buyurtma tartibi</a>
-    <a href="#serial">Timur seriali</a>
-    <a href="#aloqa">Aloqa</a>
-  </nav>
 </header>
 
-<main id="top">
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow">Afg'oniston mahsulotlari</span>
-      <h1>Yurtimizdan <em>dasturxoningizga</em></h1>
-      <p class="lead">RUSTEM Expo: Afg'onistonning quritilgan mevalari, yong'oqlari, ziravorlari va hunarmandchilik buyumlari. Halol savdo, ochiq muomala.</p>
+<main>
+<!-- ============ 1. Bosh ekran ============ -->
+<section class="hero" id="home">
+  <svg class="hero-scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="sun" cx="72%" cy="34%" r="40%"><stop offset="0" stop-color="#F3D58C" stop-opacity=".55"/><stop offset=".35" stop-color="#C9A14A" stop-opacity=".18"/><stop offset="1" stop-color="#0B2E23" stop-opacity="0"/></radialGradient>
+      <linearGradient id="mtFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5A49"/><stop offset="1" stop-color="#123E30"/></linearGradient>
+      <linearGradient id="mtMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#174A39"/><stop offset="1" stop-color="#0C2F24"/></linearGradient>
+      <linearGradient id="city" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E2A21"/><stop offset="1" stop-color="#08201A"/></linearGradient>
+      <linearGradient id="river" x1="0" x2="1"><stop offset="0" stop-color="#7FB6D9" stop-opacity="0"/><stop offset=".25" stop-color="#E3C27A"/><stop offset=".75" stop-color="#E3C27A"/><stop offset="1" stop-color="#7FB6D9" stop-opacity="0"/></linearGradient>
+      <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E5F8C" stop-opacity=".55"/><stop offset="1" stop-color="#0E2A21" stop-opacity=".9"/></linearGradient>
+    </defs>
+    <rect width="1440" height="900" fill="url(#sun)"/>
+    <!-- yulduzlar -->
+    <g fill="#F5E6BD" class="stars">
+      <circle cx="120" cy="90" r="1.2"/><circle cx="260" cy="160" r="1"/><circle cx="410" cy="70" r="1.4"/><circle cx="560" cy="140" r="1"/><circle cx="700" cy="60" r="1.2"/><circle cx="860" cy="120" r="1"/><circle cx="1180" cy="80" r="1.3"/><circle cx="1320" cy="150" r="1"/><circle cx="1010" cy="40" r="1"/><circle cx="330" cy="240" r="1"/>
+    </g>
+    <!-- yarim oy -->
+    <path d="M1236 128a34 34 0 1 0 26 56 28 28 0 1 1-26-56z" fill="#F1D99A" opacity=".85"/>
+    <!-- Hindukush / Pomir: uzoq tog'lar va qor cho'qqilari -->
+    <path d="M0 560 L120 470 L210 520 L330 400 L430 480 L520 420 L640 500 L760 380 L880 470 L980 410 L1100 490 L1220 400 L1330 470 L1440 430 V900 H0Z" fill="url(#mtFar)" opacity=".85"/>
+    <path d="M330 400 L360 430 L345 428 L330 440 L315 426 L300 432Z M760 380 L795 415 L775 410 L760 424 L742 410 L726 416Z M1220 400 L1250 432 L1232 428 L1220 438 L1206 426 L1192 432Z" fill="#E9EFE9" opacity=".55"/>
+    <path d="M0 620 L160 540 L300 600 L450 520 L600 590 L760 530 L900 600 L1060 540 L1220 600 L1440 540 V900 H0Z" fill="url(#mtMid)"/>
+    <!-- Shahar silueti: milliy me'morchilik va zamonaviy minoralar (o'ng tomonda, matnga xalaqit bermaydi) -->
+    <g transform="translate(600 282) scale(.6)">
+    <g fill="url(#city)">
+      <!-- minoralar -->
+      <rect x="170" y="520" width="26" height="200"/><path d="M164 520h38l-6-16h-26z"/><path d="M174 504h18l-9-20z"/>
+      <rect x="520" y="520" width="26" height="200"/><path d="M514 520h38l-6-16h-26z"/><path d="M524 504h18l-9-20z"/>
+      <!-- peshtoq (Registon ruhida) -->
+      <path d="M232 720V500h256v220z"/>
+      <!-- gumbaz -->
+      <path d="M560 640c0-70 40-110 90-118 50 8 90 48 90 118z"/><rect x="566" y="636" width="168" height="90"/>
+      <path d="M650 522v-26" stroke="#0E2A21" stroke-width="5"/>
+      <!-- kichik gumbazlar -->
+      <path d="M60 690c0-34 22-52 46-56 24 4 46 22 46 56z"/><rect x="62" y="688" width="88" height="40"/>
+      <!-- zamonaviy minoralar -->
+      <path d="M900 720V470l40-28v278z" fill="url(#glass)"/>
+      <path d="M950 720V420l46 30v270z" fill="url(#glass)"/>
+      <path d="M1010 720V500h70v220z" fill="url(#glass)"/>
+      <path d="M1100 720V450q30-50 60 0v270z" fill="url(#glass)"/>
+      <rect x="1180" y="540" width="80" height="180" fill="url(#glass)"/>
+      <rect x="1280" y="590" width="70" height="130" fill="url(#glass)"/>
+    </g>
+    <!-- peshtoq ichidagi ravoq va bezaklar -->
+    <path d="M290 720V600a70 70 0 0 1 140 0v120" fill="#061A14"/>
+    <path d="M290 720V600a70 70 0 0 1 140 0v120" fill="none" stroke="#C9A14A" stroke-width="2" opacity=".75"/>
+    <rect x="240" y="508" width="240" height="20" fill="none" stroke="#C9A14A" stroke-width="1.4" opacity=".55"/>
+    <path d="M330 640a30 30 0 0 1 60 0v80h-60z" fill="none" stroke="#7FB6D9" stroke-width="1.2" opacity=".5"/>
+    <!-- gumbaz qovurg'alari -->
+    <g stroke="#C9A14A" stroke-width="1.2" opacity=".55" fill="none">
+      <path d="M650 522c-20 30-28 70-28 118M650 522c20 30 28 70 28 118M650 522c-45 20-70 60-76 118M650 522c45 20 70 60 76 118"/>
+    </g>
+    <circle cx="650" cy="492" r="5" fill="#E3C27A"/>
+    <!-- zamonaviy minoralar chiroqlari -->
+    <g fill="#E3C27A" opacity=".7" class="windows">
+      <rect x="912" y="500" width="4" height="4"/><rect x="924" y="540" width="4" height="4"/><rect x="912" y="600" width="4" height="4"/>
+      <rect x="964" y="470" width="4" height="4"/><rect x="978" y="520" width="4" height="4"/><rect x="964" y="580" width="4" height="4"/><rect x="978" y="640" width="4" height="4"/>
+      <rect x="1026" y="530" width="4" height="4"/><rect x="1056" y="570" width="4" height="4"/><rect x="1040" y="620" width="4" height="4"/>
+      <rect x="1120" y="490" width="4" height="4"/><rect x="1136" y="560" width="4" height="4"/><rect x="1196" y="580" width="4" height="4"/><rect x="1232" y="620" width="4" height="4"/><rect x="1300" y="630" width="4" height="4"/>
+    </g>
+    </g>
+    <!-- yer va bog'lar -->
+    <path d="M0 720 H1440 V900 H0Z" fill="#0A2219"/>
+    <g fill="#0D2C21">
+      <ellipse cx="40" cy="730" rx="50" ry="26"/><ellipse cx="820" cy="728" rx="60" ry="24"/><ellipse cx="1400" cy="728" rx="70" ry="28"/><ellipse cx="760" cy="736" rx="40" ry="18"/>
+    </g>
+    <!-- Amudaryo: ikki qirg'oqni bog'laydigan oltin daryo -->
+    <path class="river" d="M-20 820 C 240 760, 420 860, 720 800 S 1180 760, 1460 810" fill="none" stroke="url(#river)" stroke-width="3" stroke-linecap="round"/>
+    <path class="river r2" d="M-20 846 C 260 790, 460 880, 740 828 S 1200 790, 1460 836" fill="none" stroke="url(#river)" stroke-width="1.2" stroke-linecap="round" opacity=".55"/>
+  </svg>
+  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow" data-i18n="hero.eyebrow">Afg'oniston · O'zbekiston · Dunyo</span>
+      <h1><span class="line"><span data-i18n="hero.title1">Yurtimizdan</span></span><span class="line"><span data-i18n="hero.title2">dasturxoningizga</span></span></h1>
+      <p class="lead" data-i18n="hero.lead"></p>
       <div class="hero-cta">
-        <a href="#katalog" class="btn btn-gold">Mahsulotlarni ko'rish →</a>
-        <button class="btn btn-ghost" data-open="cart">Buyurtma berish</button>
+        <a href="#catalog" class="btn btn-gold"><span data-i18n="hero.cta1">Katalogni ko'rish</span><span class="arr">→</span></a>
+        <a href="#partners" class="btn btn-glass" data-i18n="hero.cta2">Hamkor bo'lish</a>
       </div>
-      <div class="hero-stats">
-        <div><b id="statProducts">0</b><span>mahsulot turi</span></div>
-        <div><b id="statCats">0</b><span>toifa</span></div>
-        <div><b>24/7</b><span>onlayn buyurtma</span></div>
+      <div class="stats">
+        <div><b data-count="products">0</b><span data-i18n="stat.products"></span></div>
+        <div><b data-count="cats">0</b><span data-i18n="stat.cats"></span></div>
+        <div><b data-count="langs">0</b><span data-i18n="stat.langs"></span></div>
       </div>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="ring"></div>
-      <div class="disc"><span>🍇</span></div>
-      <div class="chip c1">🍯 Asal</div>
-      <div class="chip c2">🌸 Za'faron</div>
-      <div class="chip c3">🥜 Pista</div>
+  </div>
+  <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+
+<!-- ============ 2. Biz haqimizda ============ -->
+<section class="section" id="about">
+  <div class="wrap about">
+    <div class="arch-card reveal">
+      <svg class="pattern" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#girih)"/></svg>
+      <svg class="emblem" viewBox="0 0 64 64"><use href="#emblem"/></svg>
+      <blockquote>«<span data-i18n="about.motto"></span>»</blockquote>
+      <p>RUSTEM Expo</p>
+    </div>
+    <div class="about-text reveal" data-d="1">
+      <span class="eyebrow" data-i18n="about.eyebrow"></span>
+      <h2 data-i18n="about.title"></h2>
+      <p data-i18n="about.p1"></p>
+      <p data-i18n="about.p2"></p>
+      <div class="mv">
+        <div><h3 data-i18n="about.mission.t"></h3><p data-i18n="about.mission.d"></p></div>
+        <div><h3 data-i18n="about.vision.t"></h3><p data-i18n="about.vision.d"></p></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="section" id="biz">
-  <div class="wrap about-grid">
-    <div class="about-card reveal">
-      <span class="eyebrow">Shiorimiz</span>
-      <blockquote>«Halol savdo. Pok niyat. Barakali rizq.»</blockquote>
-      <p>Mahsulotning yaxshi tomonini ham, kamchiligini ham ochiq aytamiz. Mijozning ishonchi biz uchun har qanday foydadan qimmat.</p>
-    </div>
-    <div class="about-text reveal">
-      <span class="eyebrow">Biz kimmiz</span>
-      <h2>RUSTEM Expo: oilaviy savdo an'anasi</h2>
-      <p>Biz Afg'oniston bozorlaridan tanlangan mahsulotlarni O'zbekistondagi xaridorlarga yetkazamiz. Savdoni otadan bolaga o'tgan omonat deb bilamiz: o'lchov to'g'ri, gap ochiq, va'da bajariladi.</p>
-      <p>Instagram'da «TIMUR — HALOL SAVDOGAR» multserialini ham yaratamiz: unda har kuni savdo odobi haqida bitta saboq bor.</p>
-      <ul class="checks">
-        <li>Mahsulot haqida ochiq va to'g'ri ma'lumot</li>
-        <li>Buyurtmadan oldin narx va yetkazishni aniq kelishamiz</li>
-        <li>Har bir mijoz bilan shaxsan aloqa</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="section values">
+<!-- ============ Qadriyatlar ============ -->
+<section class="section band">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Qadriyatlarimiz</span>
-      <h2>Nima uchun bizni tanlashadi</h2>
-      <span class="ornament"></span>
+      <span class="eyebrow" data-i18n="values.eyebrow"></span>
+      <h2 data-i18n="values.title"></h2>
     </div>
-    <div class="value-grid">
-      <div class="value reveal"><div class="ic">⚖️</div><h3>Halollik</h3><p>Mahsulotning aybi yashirilmaydi. Tarozi va so'zimiz to'g'ri.</p></div>
-      <div class="value reveal"><div class="ic">🌿</div><h3>Tanlangan mahsulot</h3><p>Har bir partiyani ko'zdan kechirib, keyin taklif qilamiz.</p></div>
-      <div class="value reveal"><div class="ic">🤝</div><h3>Mijozga hurmat</h3><p>Savolingizga shaxsan javob beramiz, shoshirmaymiz.</p></div>
-      <div class="value reveal"><div class="ic">📦</div><h3>Qulay buyurtma</h3><p>Saytda tanlang, Telegram yoki WhatsApp orqali bir bosishda yuboring.</p></div>
+    <div class="values">
+      <article class="value reveal"><div class="ic"><svg><use href="#i-scale"/></svg></div><h3 data-i18n="v1.t"></h3><p data-i18n="v1.d"></p></article>
+      <article class="value reveal" data-d="1"><div class="ic"><svg><use href="#i-leaf"/></svg></div><h3 data-i18n="v2.t"></h3><p data-i18n="v2.d"></p></article>
+      <article class="value reveal" data-d="2"><div class="ic"><svg><use href="#i-people"/></svg></div><h3 data-i18n="v3.t"></h3><p data-i18n="v3.d"></p></article>
+      <article class="value reveal" data-d="3"><div class="ic"><svg><use href="#i-bridge"/></svg></div><h3 data-i18n="v4.t"></h3><p data-i18n="v4.d"></p></article>
     </div>
   </div>
 </section>
 
-<section class="section" id="katalog">
+<!-- ============ 3. Katalog ============ -->
+<section class="section" id="catalog">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Katalog</span>
-      <h2>Mahsulotlarimiz</h2>
-      <p>Yoqqanini ♥ bilan belgilang, miqdorini tanlab savatga qo'shing.</p>
-      <span class="ornament"></span>
+      <span class="eyebrow" data-i18n="cat.eyebrow"></span>
+      <h2 data-i18n="cat.title"></h2>
+      <p data-i18n="cat.lead"></p>
     </div>
     <div class="toolbar">
-      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="chips" id="chips"></div>
       <label class="search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="q" type="search" placeholder="Mahsulot qidirish..." aria-label="Mahsulot qidirish">
+        <svg><use href="#i-search"/></svg>
+        <span class="sr-only" data-i18n="cat.search"></span>
+        <input id="q" type="search" data-i18n-ph="cat.search" autocomplete="off">
       </label>
     </div>
     <div class="grid" id="grid"></div>
-    <p class="note">Narx va mavjudlik buyurtmani tasdiqlashda aniqlashtiriladi. Rasmlar namunaviy.</p>
+    <p class="note" data-i18n="cat.sample"></p>
   </div>
 </section>
 
-<section class="section values" id="tartib">
+<!-- ============ Buyurtma tartibi ============ -->
+<section class="section band">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Qanday buyurtma beriladi</span>
-      <h2>4 oddiy qadam</h2>
-      <span class="ornament"></span>
+      <span class="eyebrow" data-i18n="steps.eyebrow"></span>
+      <h2 data-i18n="steps.title"></h2>
     </div>
     <div class="steps">
-      <div class="step reveal"><h3>Tanlang</h3><p>Katalogdan mahsulot va miqdorni tanlab, savatga qo'shing.</p></div>
-      <div class="step reveal"><h3>Ma'lumot qoldiring</h3><p>Ismingiz, telefoningiz va manzilingizni yozing.</p></div>
-      <div class="step reveal"><h3>Yuboring</h3><p>Buyurtma Telegram yoki WhatsApp orqali bizga tayyor xabar bo'lib keladi.</p></div>
-      <div class="step reveal"><h3>Kelishamiz</h3><p>Narx, to'lov va yetkazib berishni siz bilan shaxsan aniqlashtiramiz.</p></div>
+      <div class="step reveal"><h3 data-i18n="s1.t"></h3><p data-i18n="s1.d"></p></div>
+      <div class="step reveal" data-d="1"><h3 data-i18n="s2.t"></h3><p data-i18n="s2.d"></p></div>
+      <div class="step reveal" data-d="2"><h3 data-i18n="s3.t"></h3><p data-i18n="s3.d"></p></div>
+      <div class="step reveal" data-d="3"><h3 data-i18n="s4.t"></h3><p data-i18n="s4.d"></p></div>
     </div>
   </div>
 </section>
 
-<section class="section" id="serial">
+<!-- ============ 4. Hamkorlik (B2B) ============ -->
+<section class="section b2b" id="partners">
+  <svg class="pattern" width="100%" height="100%" aria-hidden="true"><rect width="100%" height="100%" fill="url(#girih)"/></svg>
   <div class="wrap">
-    <div class="series reveal">
-      <div class="book">OTAMNING<br>O'GITLARI</div>
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="b2b.eyebrow"></span>
+      <h2 data-i18n="b2b.title"></h2>
+      <p data-i18n="b2b.lead"></p>
+    </div>
+    <div class="b2b-grid">
+      <div class="feat">
+        <div class="reveal"><span class="ic"><svg><use href="#i-box"/></svg></span><span><h3 data-i18n="b2b.f1.t"></h3><p data-i18n="b2b.f1.d"></p></span></div>
+        <div class="reveal" data-d="1"><span class="ic"><svg><use href="#i-user"/></svg></span><span><h3 data-i18n="b2b.f2.t"></h3><p data-i18n="b2b.f2.d"></p></span></div>
+        <div class="reveal" data-d="2"><span class="ic"><svg><use href="#i-doc"/></svg></span><span><h3 data-i18n="b2b.f3.t"></h3><p data-i18n="b2b.f3.d"></p></span></div>
+      </div>
+      <form class="form-card reveal" id="rfqForm" novalidate>
+        <h3 data-i18n="b2b.form"></h3>
+        <div class="fields">
+          <div class="field"><label for="f-company"><span data-i18n="b2b.company"></span> *</label><input id="f-company" name="company" required autocomplete="organization"></div>
+          <div class="field"><label for="f-country"><span data-i18n="b2b.country"></span> *</label><input id="f-country" name="country" required autocomplete="country-name"></div>
+          <div class="field"><label for="f-person"><span data-i18n="b2b.person"></span> *</label><input id="f-person" name="person" required autocomplete="name"></div>
+          <div class="field"><label for="f-contact"><span data-i18n="b2b.contact"></span> *</label><input id="f-contact" name="contact" required autocomplete="email"></div>
+          <div class="field full"><label for="f-products" data-i18n="b2b.products"></label><input id="f-products" name="products"></div>
+          <div class="field full"><label for="f-volume" data-i18n="b2b.volume"></label><input id="f-volume" name="volume"></div>
+          <div class="field full"><label for="f-msg" data-i18n="b2b.msg"></label><textarea id="f-msg" name="msg" rows="3"></textarea></div>
+        </div>
+        <div class="send-row" data-channels="rfq"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. Kutubxona (taklif) ============ -->
+<section class="section" id="library">
+  <div class="wrap">
+    <div class="lib-teaser reveal">
+      <svg class="mihrab" viewBox="0 0 180 220" aria-hidden="true">
+        <path d="M10 215V95a80 80 0 0 1 160 0v120" fill="#0F3D2E" stroke="url(#gGold)" stroke-width="2.5"/>
+        <path d="M30 215V100a60 60 0 0 1 120 0v115" fill="#082119" stroke="#C9A14A" stroke-width="1" opacity=".8"/>
+        <g class="lamp"><path d="M90 40v26" stroke="#C9A14A" stroke-width="1.5"/><path d="M78 66h24l-4 16H82z" fill="#E3C27A"/><circle cx="90" cy="88" r="24" fill="#F3D58C" opacity=".18"/></g>
+        <path d="M58 170h64v14H58z" fill="#165440" stroke="#C9A14A"/><path d="M62 170c10-12 22-12 28 0 6-12 18-12 28 0" fill="#FAF6EC" stroke="#C9A14A"/><path d="M90 158v12" stroke="#C9A14A"/>
+      </svg>
       <div>
-        <span class="eyebrow">Instagram multserial</span>
-        <h2>TIMUR — HALOL SAVDOGAR</h2>
-        <p>Kichkina Timur otasining do'konida halol savdo saboqlarini o'rganadi. 1-mavsum: «Otamning o'gitlari», 30 qism. Bir kun, bir video, bir ibrat.</p>
-        <div class="quote">«Dadam menga shunday o'rgatganlar.»</div>
-        <a class="btn btn-gold" id="igBtn" href="#" target="_blank" rel="noopener">Instagram'da tomosha qilish →</a>
+        <span class="eyebrow" data-i18n="lib.eyebrow"></span>
+        <h2 data-i18n="lib.title"></h2>
+        <p data-i18n="lib.lead"></p>
+        <a class="btn btn-gold" href="kutubxona/"><span data-i18n="lib.enter"></span><span class="arr">→</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section values" id="aloqa">
+<!-- ============ Serial ============ -->
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="series reveal">
+      <div class="book">OTAMNING<br>O'GITLARI</div>
+      <div><h3 data-i18n="series.title"></h3><p data-i18n="series.d"></p></div>
+      <a class="btn btn-line" id="igBtn" href="#" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#i-insta"/></svg><span data-i18n="series.cta"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Aloqa ============ -->
+<section class="section band" id="contact">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Aloqa</span>
-      <h2>Biz bilan bog'laning</h2>
-      <span class="ornament"></span>
+      <span class="eyebrow" data-i18n="contact.eyebrow"></span>
+      <h2 data-i18n="contact.title"></h2>
     </div>
-    <div class="contact-grid" id="contacts"></div>
+    <div class="contacts" id="contacts"></div>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="logo"><span class="logo-mark">R</span><span>RUSTEM<small>EXPO</small></span></div>
-  <div class="motto">Afg'oniston mahsulotlari. Yurtimizdan dasturxoningizga.</div>
-  <div>© <span id="yr"></span> RUSTEM Expo. Halol savdo. Pok niyat. Barakali rizq.</div>
+  <svg class="skyline" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true"><path fill="#E3C27A" d="M0 160V120h80v-30c0-25 20-40 40-42 20 2 40 17 40 42v30h60V60h12l-6-14h18l-6 14h12v60h80V70h220v50h40c0-50 30-80 70-86 40 6 70 36 70 86h50V50l30-20v130zM1020 160V60l40 24v76zm60 0V90h60v70zm80 0V70q24-40 48 0v90zm70 0v-60h70v60z"/></svg>
+  <div class="wrap">
+    <a href="#home" class="brand"><svg><use href="#emblem"/></svg><span class="brand-name">RUSTEM<small>EXPO</small></span></a>
+    <div class="slogan" data-i18n="footer.slogan"></div>
+    <div>© <span id="yr"></span> RUSTEM Expo. <span data-i18n="footer.rights"></span></div>
+    <span class="ai-badge" data-i18n="ai.badge" hidden></span>
+  </div>
 </footer>
 
-<div class="bottom-bar">
-  <a href="#katalog" class="btn btn-line">Katalog</a>
-  <button class="btn btn-green" data-open="cart">Savat · <span id="barCount">0</span></button>
-</div>
+<!-- ============ Telefon: pastki menyu ============ -->
+<nav class="tabbar" aria-label="Menu">
+  <a href="#home" data-tab="home"><svg><use href="#i-home"/></svg><span data-i18n="nav.home"></span></a>
+  <a href="#catalog" data-tab="catalog"><svg><use href="#i-grid"/></svg><span data-i18n="nav.catalog"></span></a>
+  <a href="#partners" data-tab="partners"><svg><use href="#i-hand"/></svg><span data-i18n="nav.partners"></span></a>
+  <a href="kutubxona/"><svg><use href="#i-book"/></svg><span data-i18n="nav.library"></span></a>
+  <button data-open="cart"><svg><use href="#i-bag"/></svg><span data-i18n="nav.cart"></span><span class="badge" data-badge="cart" data-n="0">0</span></button>
+</nav>
 
 <div class="overlay" id="overlay"></div>
-
-<aside class="drawer" id="cartDrawer" aria-label="Savat">
-  <div class="drawer-head"><h3>🛍 Savatingiz</h3><button class="icon-btn" data-close aria-label="Yopish">✕</button></div>
+<aside class="drawer" id="drawer-cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+  <div class="grab"></div>
+  <div class="drawer-head"><h3 id="cartTitle" data-i18n="cart.title"></h3><button class="icon-btn" data-close aria-label="×"><svg><use href="#i-x"/></svg></button></div>
   <div class="drawer-body" id="cartBody"></div>
   <div class="drawer-foot" id="cartFoot"></div>
 </aside>
-
-<aside class="drawer" id="favDrawer" aria-label="Yoqtirganlarim">
-  <div class="drawer-head"><h3>♥ Yoqtirganlarim</h3><button class="icon-btn" data-close aria-label="Yopish">✕</button></div>
+<aside class="drawer" id="drawer-fav" role="dialog" aria-modal="true" aria-labelledby="favTitle">
+  <div class="grab"></div>
+  <div class="drawer-head"><h3 id="favTitle" data-i18n="fav.title"></h3><button class="icon-btn" data-close aria-label="×"><svg><use href="#i-x"/></svg></button></div>
   <div class="drawer-body" id="favBody"></div>
   <div class="drawer-foot" id="favFoot"></div>
 </aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<div class="toast" id="toast"></div>
-
-<script>
-/* =========================================================
-   SOZLAMALAR — shu yerni o'zgartiring
-   ========================================================= */
-const CONFIG = {
-  telegram: "",              // masalan: "rustem_expo"  (@ belgisiz)
-  whatsapp: "",              // masalan: "998901234567" (faqat raqam)
-  phone: "",                 // masalan: "+998 90 123 45 67"
-  instagram: "https://www.instagram.com/", // Instagram sahifangiz havolasi
-  address: "Manzil keyin qo'shiladi",
-  hours: "Har kuni 09:00–20:00",
-  currency: "so'm"
-};
-
-const CATEGORIES = [
-  {id:"all",   name:"Barchasi"},
-  {id:"dried", name:"Quritilgan mevalar", bg:"#f3e3c3"},
-  {id:"nuts",  name:"Yong'oqlar",         bg:"#ecdcc4"},
-  {id:"spice", name:"Ziravor va choy",    bg:"#f6d9c9"},
-  {id:"honey", name:"Asal",               bg:"#f8e6b0"},
-  {id:"fresh", name:"Yangi mevalar",      bg:"#f4d3d3"},
-  {id:"craft", name:"Hunarmandchilik",    bg:"#dfe7e1"}
-];
-
-/* Mahsulotlar: price = null bo'lsa «Narxi kelishiladi» chiqadi.
-   img: rasm havolasi (masalan "rasmlar/mayiz.jpg"); bo'sh bo'lsa emoji ko'rinadi. */
-const PRODUCTS = [
-  {id:"mayiz",   cat:"dried", name:"Mayiz",                   emoji:"🍇", unit:"kg",   price:null, desc:"Afg'on uzumidan quritilgan mayiz."},
-  {id:"turshak", cat:"dried", name:"Turshak",                 emoji:"🍑", unit:"kg",   price:null, desc:"Quritilgan o'rik, choy va pishiriqlar uchun."},
-  {id:"anjir",   cat:"dried", name:"Quritilgan anjir",        emoji:"🟤", unit:"kg",   price:null, desc:"Shirin va yumshoq quritilgan anjir."},
-  {id:"mix",     cat:"dried", name:"Quritilgan mevalar to'plami", emoji:"🎁", unit:"to'plam", price:null, desc:"Bir nechta turdagi quritilgan mevalar, sovg'a uchun."},
-  {id:"bodom",   cat:"nuts",  name:"Bodom",                   emoji:"🌰", unit:"kg",   price:null, desc:"Tozalangan bodom mag'zi."},
-  {id:"pista",   cat:"nuts",  name:"Pista",                   emoji:"🥜", unit:"kg",   price:null, desc:"Po'stli pista."},
-  {id:"yongoq",  cat:"nuts",  name:"Yong'oq",                 emoji:"🫘", unit:"kg",   price:null, desc:"Yong'oq mag'zi."},
-  {id:"zafaron", cat:"spice", name:"Za'faron",                emoji:"🌸", unit:"gramm",price:null, desc:"Afg'on za'faroni, oz miqdorda qadoqlanadi."},
-  {id:"choy",    cat:"spice", name:"Choy",                    emoji:"🍵", unit:"kg",   price:null, desc:"Ko'k va qora choy navlari."},
-  {id:"asal",    cat:"honey", name:"Asal",                    emoji:"🍯", unit:"kg",   price:null, desc:"Tabiiy asal, idishda."},
-  {id:"anor",    cat:"fresh", name:"Anor",                    emoji:"🍎", unit:"kg",   price:null, desc:"Mavsumiy, yetkazish mavsumga bog'liq."},
-  {id:"uzum",    cat:"fresh", name:"Uzum",                    emoji:"🍇", unit:"kg",   price:null, desc:"Mavsumiy yangi uzum."},
-  {id:"gilam",   cat:"craft", name:"Qo'lda to'qilgan gilam",  emoji:"🧶", unit:"dona", price:null, desc:"O'lcham va naqsh buyurtma bilan kelishiladi."},
-  {id:"mato",    cat:"craft", name:"Milliy mato",             emoji:"🧵", unit:"metr", price:null, desc:"An'anaviy naqshli matolar."},
-  {id:"kiyim",   cat:"craft", name:"Milliy kiyim",            emoji:"👘", unit:"dona", price:null, desc:"O'lcham buyurtmada aniqlashtiriladi."}
-];
-
-/* ========================================================= */
-const $ = s => document.querySelector(s);
-const fmt = n => n.toLocaleString("ru-RU").replace(/,/g," ");
-const byId = id => PRODUCTS.find(p => p.id === id);
-const catOf = id => CATEGORIES.find(c => c.id === id) || {};
-const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } };
-const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} };
-const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-
-let cart = load("rx_cart", {});          // {id: qty}
-let favs = new Set(load("rx_favs", []));
-let state = { cat: "all", q: "" };
-const pending = {};                       // card qty selections
-
-// drop items no longer in catalog
-Object.keys(cart).forEach(id => { if (!byId(id)) delete cart[id]; });
-favs.forEach(id => { if (!byId(id)) favs.delete(id); });
-
-const thumbHTML = (p, cls) => {
-  const bg = catOf(p.cat).bg || "#eee";
-  return p.img
-    ? `<div class="${cls}" style="background:${bg}"><img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy"></div>`
-    : `<div class="${cls}" style="background:${bg}" aria-hidden="true">${p.emoji}</div>`;
-};
-const priceHTML = p => p.price
-  ? `<b>${fmt(p.price)} ${CONFIG.currency}</b><span>/ ${p.unit}</span>`
-  : `<span class="ask">Narxi kelishiladi</span><span>o'lchov: ${p.unit}</span>`;
-const heart = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>`;
-
-function renderTabs(){
-  $("#tabs").innerHTML = CATEGORIES.map(c =>
-    `<button class="tab ${state.cat===c.id?"active":""}" data-cat="${c.id}" role="tab">${c.name}</button>`).join("");
-}
-
-function renderGrid(){
-  const q = state.q.trim().toLowerCase();
-  const list = PRODUCTS.filter(p =>
-    (state.cat === "all" || p.cat === state.cat) &&
-    (!q || (p.name + " " + p.desc).toLowerCase().includes(q)));
-  $("#grid").innerHTML = list.length ? list.map(p => `
-    <article class="card">
-      <div class="thumb" style="background:${catOf(p.cat).bg}">
-        ${p.img ? `<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">` : `<span aria-hidden="true">${p.emoji}</span>`}
-        <span class="tag">${catOf(p.cat).name}</span>
-        <button class="fav ${favs.has(p.id)?"on":""}" data-fav="${p.id}" aria-label="Yoqtirish">${heart}</button>
-      </div>
-      <div class="card-body">
-        <h3>${esc(p.name)}</h3>
-        <p class="desc">${esc(p.desc)}</p>
-        <div class="price">${priceHTML(p)}</div>
-        <div class="buy">
-          <div class="qty">
-            <button data-step="-1" data-id="${p.id}" aria-label="Kamaytirish">−</button>
-            <input type="number" min="1" value="${pending[p.id]||1}" data-pq="${p.id}" aria-label="Miqdor">
-            <button data-step="1" data-id="${p.id}" aria-label="Ko'paytirish">+</button>
-          </div>
-          <button class="btn btn-green" data-add="${p.id}">${cart[p.id] ? "✓ Savatda" : "Savatga"}</button>
-        </div>
-      </div>
-    </article>`).join("")
-    : `<div class="empty">Hech narsa topilmadi. Boshqa so'z bilan qidirib ko'ring.</div>`;
-}
-
-function counts(){
-  const n = Object.keys(cart).length;
-  $("#cartBadge").textContent = n; $("#cartBadge").dataset.n = n;
-  $("#favBadge").textContent = favs.size; $("#favBadge").dataset.n = favs.size;
-  $("#barCount").textContent = n;
-}
-
-function persist(){ save("rx_cart", cart); save("rx_favs", [...favs]); counts(); }
-
-function renderCart(){
-  const ids = Object.keys(cart);
-  if (!ids.length){
-    $("#cartBody").innerHTML = `<div class="drawer-empty"><div>🛍</div>Savat hozircha bo'sh.<br>Katalogdan mahsulot tanlang.</div>`;
-    $("#cartFoot").innerHTML = `<button class="btn btn-green btn-block" data-goto="katalog">Katalogga o'tish</button>`;
-    return;
-  }
-  const f = load("rx_form", {});
-  let total = 0, priced = true;
-  const rows = ids.map(id => {
-    const p = byId(id), q = cart[id];
-    if (p.price) total += p.price * q; else priced = false;
-    return `<div class="line-item">
-      ${thumbHTML(p,"mini")}
-      <div><h4>${esc(p.name)}</h4><small>${p.price ? fmt(p.price)+" "+CONFIG.currency+" / "+p.unit : "Narxi kelishiladi"}</small><br>
-        <button class="rm" data-rm="${id}">O'chirish</button></div>
-      <div class="qty">
-        <button data-cstep="-1" data-id="${id}" aria-label="Kamaytirish">−</button>
-        <input type="number" min="1" value="${q}" data-cq="${id}" aria-label="Miqdor">
-        <button data-cstep="1" data-id="${id}" aria-label="Ko'paytirish">+</button>
-      </div>
-    </div>`;
-  }).join("");
-  $("#cartBody").innerHTML = rows + `
-    <form class="form" id="orderForm" novalidate>
-      <label>Ismingiz *<input name="name" autocomplete="name" value="${esc(f.name||"")}" required></label>
-      <label>Telefon raqamingiz *<input name="phone" type="tel" autocomplete="tel" placeholder="+998 __ ___ __ __" value="${esc(f.phone||"")}" required></label>
-      <label>Shahar va manzil *<input name="addr" autocomplete="street-address" value="${esc(f.addr||"")}" required></label>
-      <label>Izoh<textarea name="note" rows="2" placeholder="Qadoqlash, yetkazish vaqti va h.k.">${esc(f.note||"")}</textarea></label>
-    </form>`;
-  const hasTg = !!CONFIG.telegram, hasWa = !!CONFIG.whatsapp;
-  $("#cartFoot").innerHTML = `
-    <div class="total"><span>Jami:</span><span>${total ? fmt(total)+" "+CONFIG.currency + (priced?"":" + kelishiladi") : "Narx kelishiladi"}</span></div>
-    <div class="send-row">
-      <button class="btn btn-tg" data-send="tg" ${hasTg?"":"disabled title='Telegram hali sozlanmagan'"}>Telegram</button>
-      <button class="btn btn-wa" data-send="wa" ${hasWa?"":"disabled title='WhatsApp hali sozlanmagan'"}>WhatsApp</button>
-    </div>
-    <button class="btn btn-line btn-block" data-send="copy" style="margin-top:10px">Buyurtma matnini nusxalash</button>
-    <p class="small-note">Saytda to'lov olinmaydi. Narx, to'lov va yetkazish siz bilan shaxsan kelishiladi.</p>`;
-}
-
-function renderFav(){
-  const ids = [...favs];
-  if (!ids.length){
-    $("#favBody").innerHTML = `<div class="drawer-empty"><div>♡</div>Hali hech narsa belgilanmagan.<br>Mahsulot kartasidagi ♥ ni bosing.</div>`;
-    $("#favFoot").innerHTML = "";
-    return;
-  }
-  $("#favBody").innerHTML = ids.map(id => { const p = byId(id); return `
-    <div class="line-item">
-      ${thumbHTML(p,"mini")}
-      <div><h4>${esc(p.name)}</h4><small>${catOf(p.cat).name}</small><br><button class="rm" data-unfav="${id}">Olib tashlash</button></div>
-      <button class="btn btn-green" style="padding:8px 14px;min-height:40px;font-size:.85rem" data-add="${id}">${cart[id]?"✓":"Savatga"}</button>
-    </div>`}).join("");
-  $("#favFoot").innerHTML = `<button class="btn btn-gold btn-block" data-allfav>Hammasini savatga qo'shish</button>`;
-}
-
-function renderContacts(){
-  const items = [
-    CONFIG.telegram && {ic:"✈️", t:"Telegram", v:"@"+CONFIG.telegram, h:"https://t.me/"+CONFIG.telegram},
-    CONFIG.whatsapp && {ic:"💬", t:"WhatsApp", v:"+"+CONFIG.whatsapp, h:"https://wa.me/"+CONFIG.whatsapp},
-    CONFIG.phone && {ic:"📞", t:"Telefon", v:CONFIG.phone, h:"tel:"+CONFIG.phone.replace(/\s/g,"")},
-    {ic:"📸", t:"Instagram", v:"RUSTEM Expo", h:CONFIG.instagram},
-    {ic:"📍", t:"Manzil", v:CONFIG.address},
-    {ic:"🕘", t:"Ish vaqti", v:CONFIG.hours}
-  ].filter(Boolean);
-  $("#contacts").innerHTML = items.map(i => i.h
-    ? `<a class="contact" href="${esc(i.h)}" target="_blank" rel="noopener"><span class="ic">${i.ic}</span><b>${i.t}</b><span>${esc(i.v)}</span></a>`
-    : `<div class="contact"><span class="ic">${i.ic}</span><b>${i.t}</b><span>${esc(i.v)}</span></div>`).join("");
-  $("#igBtn").href = CONFIG.instagram;
-}
-
-function renderAll(){ renderGrid(); renderCart(); renderFav(); counts(); }
-
-/* ----- drawer ----- */
-function openDrawer(which){
-  closeDrawers();
-  (which === "fav" ? (renderFav(), $("#favDrawer")) : (renderCart(), $("#cartDrawer"))).classList.add("show");
-  $("#overlay").classList.add("show");
-  document.body.style.overflow = "hidden";
-}
-function closeDrawers(){
-  document.querySelectorAll(".drawer").forEach(d => d.classList.remove("show"));
-  $("#overlay").classList.remove("show");
-  document.body.style.overflow = "";
-}
-
-let tt;
-function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove("show"),2200); }
-
-function addToCart(id, qty){
-  cart[id] = (cart[id] || 0) + Math.max(1, qty|0);
-  persist(); renderGrid(); renderFav(); renderCart();
-  toast(`✓ ${byId(id).name} savatga qo'shildi`);
-}
-
-/* ----- order ----- */
-function orderText(f){
-  const lines = Object.keys(cart).map((id,i) => {
-    const p = byId(id);
-    return `${i+1}. ${p.name} — ${cart[id]} ${p.unit}`;
-  });
-  return [
-    "🛍 Yangi buyurtma — RUSTEM Expo sayti", "",
-    ...lines, "",
-    `👤 Ism: ${f.name}`, `📞 Telefon: ${f.phone}`, `📍 Manzil: ${f.addr}`,
-    f.note ? `📝 Izoh: ${f.note}` : null
-  ].filter(l => l !== null).join("\n");
-}
-function readForm(){
-  const form = $("#orderForm"); if (!form) return null;
-  const d = Object.fromEntries(new FormData(form));
-  Object.keys(d).forEach(k => d[k] = d[k].trim());
-  save("rx_form", d);
-  let ok = true;
-  ["name","phone","addr"].forEach(k => {
-    const el = form.elements[k];
-    const bad = !d[k] || (k==="phone" && d[k].replace(/\D/g,"").length < 9);
-    el.classList.toggle("err", bad); if (bad) ok = false;
-  });
-  if (!ok){ toast("Iltimos, ism, telefon va manzilni to'ldiring"); return null; }
-  return d;
-}
-async function send(kind){
-  const f = readForm(); if (!f) return;
-  const text = orderText(f);
-  if (kind === "tg"){
-    try { await navigator.clipboard.writeText(text); } catch {}
-    window.open(`https://t.me/${CONFIG.telegram}?text=${encodeURIComponent(text)}`, "_blank");
-    toast("Telegram ochildi. Xabar matni nusxalandi");
-  } else if (kind === "wa"){
-    window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`, "_blank");
-  } else {
-    try { await navigator.clipboard.writeText(text); toast("Buyurtma matni nusxalandi"); }
-    catch { prompt("Matnni nusxalang:", text); }
-  }
-}
-
-/* ----- events ----- */
-document.addEventListener("click", e => {
-  const t = e.target.closest("button,a"); if (!t) return;
-  const d = t.dataset;
-  if (d.cat){ state.cat = d.cat; renderTabs(); renderGrid(); }
-  else if (d.fav){
-    favs.has(d.fav) ? favs.delete(d.fav) : (favs.add(d.fav), toast("♥ Yoqtirganlarga qo'shildi"));
-    persist(); renderGrid(); renderFav();
-  }
-  else if (d.step){
-    const inp = document.querySelector(`[data-pq="${d.id}"]`);
-    const v = Math.max(1, (parseInt(inp.value)||1) + +d.step);
-    inp.value = v; pending[d.id] = v;
-  }
-  else if (d.add){
-    const inp = document.querySelector(`[data-pq="${d.add}"]`);
-    addToCart(d.add, inp ? parseInt(inp.value)||1 : 1);
-    pending[d.add] = 1;
-  }
-  else if (d.cstep){
-    readFormSilently();
-    cart[d.id] = Math.max(1, cart[d.id] + +d.cstep); persist(); renderCart();
-  }
-  else if (d.rm){ readFormSilently(); delete cart[d.rm]; persist(); renderCart(); renderGrid(); }
-  else if (d.unfav){ favs.delete(d.unfav); persist(); renderFav(); renderGrid(); }
-  else if ("allfav" in d){
-    favs.forEach(id => { if (!cart[id]) cart[id] = 1; });
-    persist(); renderGrid(); toast("Savatga qo'shildi"); openDrawer("cart");
-  }
-  else if (d.send){ send(d.send); }
-  else if (d.open === "cart"){ openDrawer("cart"); }
-  else if (d.goto){ closeDrawers(); document.getElementById(d.goto).scrollIntoView(); }
-  else if ("close" in d){ closeDrawers(); }
-  else if (t.id === "openCart"){ openDrawer("cart"); }
-  else if (t.id === "openFav"){ openDrawer("fav"); }
-  else if (t.id === "burger"){ $("#mobileMenu").classList.toggle("open"); }
-  if (t.closest("#mobileMenu")) $("#mobileMenu").classList.remove("open");
-});
-function readFormSilently(){
-  const form = $("#orderForm"); if (!form) return;
-  const d = Object.fromEntries(new FormData(form)); save("rx_form", d);
-}
-document.addEventListener("change", e => {
-  const el = e.target;
-  if (el.dataset.pq){ pending[el.dataset.pq] = el.value = Math.max(1, parseInt(el.value)||1); }
-  if (el.dataset.cq){ readFormSilently(); cart[el.dataset.cq] = Math.max(1, parseInt(el.value)||1); persist(); renderCart(); }
-});
-document.addEventListener("input", e => { if (e.target.closest("#orderForm")) { e.target.classList.remove("err"); readFormSilently(); } });
-$("#q").addEventListener("input", e => { state.q = e.target.value; renderGrid(); });
-$("#overlay").addEventListener("click", closeDrawers);
-document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawers(); });
-
-/* ----- init ----- */
-$("#yr").textContent = new Date().getFullYear();
-$("#statProducts").textContent = PRODUCTS.length;
-$("#statCats").textContent = CATEGORIES.length - 1;
-renderTabs(); renderContacts(); renderAll();
-
-const io = "IntersectionObserver" in window && new IntersectionObserver(es => es.forEach(x => {
-  if (x.isIntersecting){ x.target.classList.add("in"); io.unobserve(x.target); }
-}), {threshold:.12});
-document.querySelectorAll(".reveal").forEach(el => io ? io.observe(el) : el.classList.add("in"));
-</script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/hero.js"></script>
+<script src="assets/js/app.js"></script>
 </body>
 </html>

@@ -1,6 +1,9 @@
-# RUSTEM Expo rasmiy sayti: ROL va TEXNIK TOPSHIRIQ (2-versiya)
+# RUSTEM Expo rasmiy sayti: ROL va TEXNIK TOPSHIRIQ (2-versiya, tasdiqlangan)
 
-> Bu hujjatni avval egasi tekshiradi va tasdiqlaydi. Sayt faqat shu tasdiqlangan topshiriq asosida quriladi.
+> **Egasi tasdiqlagan o'zgarishlar (2026-12-07):**
+> - 1-bosqichda 20 ta emas, **5 ta til**: o'zbek, rus, ingliz, turk, arab. Qolgan 15 til tarjimalar tekshirilgach qo'shiladi.
+> - 1-bosqich serversiz statik sayt sifatida qurildi (HTML/CSS/JS, `sayt/` papkasi). Next.js va Supabase 2-bosqichda, boshqaruv paneli bilan birga keladi.
+> - Kutubxonada Qur'on oyatlarining tarjimasi joylanmagan (mualliflik huquqi). Tarjima uchun quran.com'ga havola beriladi.
 
 ---
 
