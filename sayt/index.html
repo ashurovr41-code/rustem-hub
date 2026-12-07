@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="uz" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A2A20">
+<title data-i18n="meta.title">RUSTEM Expo — Afg'oniston mahsulotlari</title>
+<meta name="description" content="RUSTEM Expo: Afg'onistonning quritilgan mevalari, yong'oqlari, ziravorlari va hunarmandchilik buyumlari. Chakana va ulgurji savdo.">
+<meta property="og:title" content="RUSTEM Expo — From our land to your table">
+<meta property="og:description" content="Selected products of Afghanistan. Retail and wholesale partnership.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/emblem.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+<!-- ============ SVG kutubxonasi: emblema va ikonkalar ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1D99A"/><stop offset=".5" stop-color="#C9A14A"/><stop offset="1" stop-color="#9C7A2C"/></linearGradient>
+    <pattern id="girih" width="60" height="60" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#E3C27A" stroke-width="1"><path d="M30 2l8 20 20 8-20 8-8 20-8-20-20-8 20-8z"/><path d="M30 14l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/><circle cx="30" cy="30" r="4"/><path d="M0 0l10 10M60 0 50 10M0 60l10-10M60 60 50 50"/></g>
+    </pattern>
+  </defs>
+  <!-- Emblema: peshtoq + tog'lar + daryo + sakkiz qirrali yulduz -->
+  <symbol id="emblem" viewBox="0 0 64 64">
+    <rect x="1" y="1" width="62" height="62" rx="16" fill="#0F3D2E"/>
+    <rect x="4" y="4" width="56" height="56" rx="13" fill="none" stroke="url(#gGold)" stroke-width="1.2" opacity=".7"/>
+    <path d="M16 54V30a16 16 0 0 1 32 0v24" fill="none" stroke="url(#gGold)" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M20 46l7-10 5 6 4-5 8 9" fill="none" stroke="url(#gGold)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M19 51c4-2.5 8-2.5 13 0s9 2.5 13 0" fill="none" stroke="#7FB6D9" stroke-width="2" stroke-linecap="round"/>
+    <path d="M32 13l2.2 4.1 4.6.4-3.5 3 1.1 4.5L32 22.6 27.6 25l1.1-4.5-3.5-3 4.6-.4z" fill="url(#gGold)"/>
+  </symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 7h12l1 14H5z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></g></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.8 5.8 3.8 9s-1.2 6.2-3.8 9c-2.6-2.8-3.8-5.8-3.8-9S9.4 5.8 12 3z"/></g></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 21V10a8 8 0 0 1 16 0v11zM10 21v-5a2 2 0 0 1 4 0v5"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></g></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12l4-4 4 2 3-2 4 1 5 3"/><path d="M6 8l-2 7 5 4 4-1 6-5"/><path d="M10 14l2 2M12 12l3 3"/></g></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5z"/><path d="M12 6v14"/></g></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14M12 5l-7 2M12 5l7 2"/><path d="M2.5 14 5 7l2.5 7a2.5 2.5 0 0 1-5 0zM16.5 14 19 7l2.5 7a2.5 2.5 0 0 1-5 0z"/></g></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C4 11 9 5 20 4c0 10-5 16-13 15"/><path d="M5 19c3-5 6-8 10-10"/></g></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 20a5.5 5.5 0 0 1 11 0M14 15.5a4.5 4.5 0 0 1 7.5 3.5"/></g></symbol>
+  <symbol id="i-bridge" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16h20M4 16v4M20 16v4"/><path d="M3 16c3-8 15-8 18 0"/><path d="M8 11.5V16M12 10v6M16 11.5V16"/></g></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></g></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></g></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></g></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M21 3 3 10.5l7 2.5 2.5 7z M10 13l11-10"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
+
+<!-- ============ Yuqori menyu ============ -->
+<header class="topbar" id="topbar">
+  <div class="wrap">
+    <a href="#home" class="brand" aria-label="RUSTEM Expo">
+      <svg><use href="#emblem"/></svg>
+      <span class="brand-name">RUSTEM<small>EXPO</small></span>
+    </a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#home" data-i18n="nav.home">Bosh sahifa</a>
+      <a href="#about" data-i18n="nav.about">Biz haqimizda</a>
+      <a href="#catalog" data-i18n="nav.catalog">Katalog</a>
+      <a href="#partners" data-i18n="nav.partners">Hamkorlik</a>
+      <a href="kutubxona/" data-i18n="nav.library">Kutubxona</a>
+    </nav>
+    <div class="tools">
+      <div class="lang-wrap">
+        <button class="lang-btn" id="langBtn" aria-haspopup="menu" aria-expanded="false" data-i18n-aria="nav.lang">
+          <svg><use href="#i-globe"/></svg><span data-lang-current>UZ</span>
+        </button>
+        <div class="lang-menu" id="langMenu" role="menu"></div>
+      </div>
+      <button class="icon-btn hide-sm" data-open="fav" data-i18n-aria="nav.fav"><svg><use href="#i-heart"/></svg><span class="badge" data-badge="fav" data-n="0">0</span></button>
+      <button class="icon-btn hide-sm" data-open="cart" data-i18n-aria="nav.cart"><svg><use href="#i-bag"/></svg><span class="badge" data-badge="cart" data-n="0">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ 1. Bosh ekran ============ -->
+<section class="hero" id="home">
+  <svg class="hero-scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="sun" cx="72%" cy="34%" r="40%"><stop offset="0" stop-color="#F3D58C" stop-opacity=".55"/><stop offset=".35" stop-color="#C9A14A" stop-opacity=".18"/><stop offset="1" stop-color="#0B2E23" stop-opacity="0"/></radialGradient>
+      <linearGradient id="mtFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5A49"/><stop offset="1" stop-color="#123E30"/></linearGradient>
+      <linearGradient id="mtMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#174A39"/><stop offset="1" stop-color="#0C2F24"/></linearGradient>
+      <linearGradient id="city" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E2A21"/><stop offset="1" stop-color="#08201A"/></linearGradient>
+      <linearGradient id="river" x1="0" x2="1"><stop offset="0" stop-color="#7FB6D9" stop-opacity="0"/><stop offset=".25" stop-color="#E3C27A"/><stop offset=".75" stop-color="#E3C27A"/><stop offset="1" stop-color="#7FB6D9" stop-opacity="0"/></linearGradient>
+      <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E5F8C" stop-opacity=".55"/><stop offset="1" stop-color="#0E2A21" stop-opacity=".9"/></linearGradient>
+    </defs>
+    <rect width="1440" height="900" fill="url(#sun)"/>
+    <!-- yulduzlar -->
+    <g fill="#F5E6BD" class="stars">
+      <circle cx="120" cy="90" r="1.2"/><circle cx="260" cy="160" r="1"/><circle cx="410" cy="70" r="1.4"/><circle cx="560" cy="140" r="1"/><circle cx="700" cy="60" r="1.2"/><circle cx="860" cy="120" r="1"/><circle cx="1180" cy="80" r="1.3"/><circle cx="1320" cy="150" r="1"/><circle cx="1010" cy="40" r="1"/><circle cx="330" cy="240" r="1"/>
+    </g>
+    <!-- yarim oy -->
+    <path d="M1236 128a34 34 0 1 0 26 56 28 28 0 1 1-26-56z" fill="#F1D99A" opacity=".85"/>
+    <!-- Hindukush / Pomir: uzoq tog'lar va qor cho'qqilari -->
+    <path d="M0 560 L120 470 L210 520 L330 400 L430 480 L520 420 L640 500 L760 380 L880 470 L980 410 L1100 490 L1220 400 L1330 470 L1440 430 V900 H0Z" fill="url(#mtFar)" opacity=".85"/>
+    <path d="M330 400 L360 430 L345 428 L330 440 L315 426 L300 432Z M760 380 L795 415 L775 410 L760 424 L742 410 L726 416Z M1220 400 L1250 432 L1232 428 L1220 438 L1206 426 L1192 432Z" fill="#E9EFE9" opacity=".55"/>
+    <path d="M0 620 L160 540 L300 600 L450 520 L600 590 L760 530 L900 600 L1060 540 L1220 600 L1440 540 V900 H0Z" fill="url(#mtMid)"/>
+    <!-- Shahar silueti: milliy me'morchilik va zamonaviy minoralar (o'ng tomonda, matnga xalaqit bermaydi) -->
+    <g transform="translate(600 282) scale(.6)">
+    <g fill="url(#city)">
+      <!-- minoralar -->
+      <rect x="170" y="520" width="26" height="200"/><path d="M164 520h38l-6-16h-26z"/><path d="M174 504h18l-9-20z"/>
+      <rect x="520" y="520" width="26" height="200"/><path d="M514 520h38l-6-16h-26z"/><path d="M524 504h18l-9-20z"/>
+      <!-- peshtoq (Registon ruhida) -->
+      <path d="M232 720V500h256v220z"/>
+      <!-- gumbaz -->
+      <path d="M560 640c0-70 40-110 90-118 50 8 90 48 90 118z"/><rect x="566" y="636" width="168" height="90"/>
+      <path d="M650 522v-26" stroke="#0E2A21" stroke-width="5"/>
+      <!-- kichik gumbazlar -->
+      <path d="M60 690c0-34 22-52 46-56 24 4 46 22 46 56z"/><rect x="62" y="688" width="88" height="40"/>
+      <!-- zamonaviy minoralar -->
+      <path d="M900 720V470l40-28v278z" fill="url(#glass)"/>
+      <path d="M950 720V420l46 30v270z" fill="url(#glass)"/>
+      <path d="M1010 720V500h70v220z" fill="url(#glass)"/>
+      <path d="M1100 720V450q30-50 60 0v270z" fill="url(#glass)"/>
+      <rect x="1180" y="540" width="80" height="180" fill="url(#glass)"/>
+      <rect x="1280" y="590" width="70" height="130" fill="url(#glass)"/>
+    </g>
+    <!-- peshtoq ichidagi ravoq va bezaklar -->
+    <path d="M290 720V600a70 70 0 0 1 140 0v120" fill="#061A14"/>
+    <path d="M290 720V600a70 70 0 0 1 140 0v120" fill="none" stroke="#C9A14A" stroke-width="2" opacity=".75"/>
+    <rect x="240" y="508" width="240" height="20" fill="none" stroke="#C9A14A" stroke-width="1.4" opacity=".55"/>
+    <path d="M330 640a30 30 0 0 1 60 0v80h-60z" fill="none" stroke="#7FB6D9" stroke-width="1.2" opacity=".5"/>
+    <!-- gumbaz qovurg'alari -->
+    <g stroke="#C9A14A" stroke-width="1.2" opacity=".55" fill="none">
+      <path d="M650 522c-20 30-28 70-28 118M650 522c20 30 28 70 28 118M650 522c-45 20-70 60-76 118M650 522c45 20 70 60 76 118"/>
+    </g>
+    <circle cx="650" cy="492" r="5" fill="#E3C27A"/>
+    <!-- zamonaviy minoralar chiroqlari -->
+    <g fill="#E3C27A" opacity=".7" class="windows">
+      <rect x="912" y="500" width="4" height="4"/><rect x="924" y="540" width="4" height="4"/><rect x="912" y="600" width="4" height="4"/>
+      <rect x="964" y="470" width="4" height="4"/><rect x="978" y="520" width="4" height="4"/><rect x="964" y="580" width="4" height="4"/><rect x="978" y="640" width="4" height="4"/>
+      <rect x="1026" y="530" width="4" height="4"/><rect x="1056" y="570" width="4" height="4"/><rect x="1040" y="620" width="4" height="4"/>
+      <rect x="1120" y="490" width="4" height="4"/><rect x="1136" y="560" width="4" height="4"/><rect x="1196" y="580" width="4" height="4"/><rect x="1232" y="620" width="4" height="4"/><rect x="1300" y="630" width="4" height="4"/>
+    </g>
+    </g>
+    <!-- yer va bog'lar -->
+    <path d="M0 720 H1440 V900 H0Z" fill="#0A2219"/>
+    <g fill="#0D2C21">
+      <ellipse cx="40" cy="730" rx="50" ry="26"/><ellipse cx="820" cy="728" rx="60" ry="24"/><ellipse cx="1400" cy="728" rx="70" ry="28"/><ellipse cx="760" cy="736" rx="40" ry="18"/>
+    </g>
+    <!-- Amudaryo: ikki qirg'oqni bog'laydigan oltin daryo -->
+    <path class="river" d="M-20 820 C 240 760, 420 860, 720 800 S 1180 760, 1460 810" fill="none" stroke="url(#river)" stroke-width="3" stroke-linecap="round"/>
+    <path class="river r2" d="M-20 846 C 260 790, 460 880, 740 828 S 1200 790, 1460 836" fill="none" stroke="url(#river)" stroke-width="1.2" stroke-linecap="round" opacity=".55"/>
+  </svg>
+  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow" data-i18n="hero.eyebrow">Afg'oniston · O'zbekiston · Dunyo</span>
+      <h1><span class="line"><span data-i18n="hero.title1">Yurtimizdan</span></span><span class="line"><span data-i18n="hero.title2">dasturxoningizga</span></span></h1>
+      <p class="lead" data-i18n="hero.lead"></p>
+      <div class="hero-cta">
+        <a href="#catalog" class="btn btn-gold"><span data-i18n="hero.cta1">Katalogni ko'rish</span><span class="arr">→</span></a>
+        <a href="#partners" class="btn btn-glass" data-i18n="hero.cta2">Hamkor bo'lish</a>
+      </div>
+      <div class="stats">
+        <div><b data-count="products">0</b><span data-i18n="stat.products"></span></div>
+        <div><b data-count="cats">0</b><span data-i18n="stat.cats"></span></div>
+        <div><b data-count="langs">0</b><span data-i18n="stat.langs"></span></div>
+      </div>
+    </div>
+  </div>
+  <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+
+<!-- ============ 2. Biz haqimizda ============ -->
+<section class="section" id="about">
+  <div class="wrap about">
+    <div class="arch-card reveal">
+      <svg class="pattern" width="100%" height="100%"><rect width="100%" height="100%" fill="url(#girih)"/></svg>
+      <svg class="emblem" viewBox="0 0 64 64"><use href="#emblem"/></svg>
+      <blockquote>«<span data-i18n="about.motto"></span>»</blockquote>
+      <p>RUSTEM Expo</p>
+    </div>
+    <div class="about-text reveal" data-d="1">
+      <span class="eyebrow" data-i18n="about.eyebrow"></span>
+      <h2 data-i18n="about.title"></h2>
+      <p data-i18n="about.p1"></p>
+      <p data-i18n="about.p2"></p>
+      <div class="mv">
+        <div><h3 data-i18n="about.mission.t"></h3><p data-i18n="about.mission.d"></p></div>
+        <div><h3 data-i18n="about.vision.t"></h3><p data-i18n="about.vision.d"></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Qadriyatlar ============ -->
+<section class="section band">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="values.eyebrow"></span>
+      <h2 data-i18n="values.title"></h2>
+    </div>
+    <div class="values">
+      <article class="value reveal"><div class="ic"><svg><use href="#i-scale"/></svg></div><h3 data-i18n="v1.t"></h3><p data-i18n="v1.d"></p></article>
+      <article class="value reveal" data-d="1"><div class="ic"><svg><use href="#i-leaf"/></svg></div><h3 data-i18n="v2.t"></h3><p data-i18n="v2.d"></p></article>
+      <article class="value reveal" data-d="2"><div class="ic"><svg><use href="#i-people"/></svg></div><h3 data-i18n="v3.t"></h3><p data-i18n="v3.d"></p></article>
+      <article class="value reveal" data-d="3"><div class="ic"><svg><use href="#i-bridge"/></svg></div><h3 data-i18n="v4.t"></h3><p data-i18n="v4.d"></p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. Katalog ============ -->
+<section class="section" id="catalog">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="cat.eyebrow"></span>
+      <h2 data-i18n="cat.title"></h2>
+      <p data-i18n="cat.lead"></p>
+    </div>
+    <div class="toolbar">
+      <div class="chips" id="chips"></div>
+      <label class="search">
+        <svg><use href="#i-search"/></svg>
+        <span class="sr-only" data-i18n="cat.search"></span>
+        <input id="q" type="search" data-i18n-ph="cat.search" autocomplete="off">
+      </label>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="note" data-i18n="cat.sample"></p>
+  </div>
+</section>
+
+<!-- ============ Buyurtma tartibi ============ -->
+<section class="section band">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="steps.eyebrow"></span>
+      <h2 data-i18n="steps.title"></h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3 data-i18n="s1.t"></h3><p data-i18n="s1.d"></p></div>
+      <div class="step reveal" data-d="1"><h3 data-i18n="s2.t"></h3><p data-i18n="s2.d"></p></div>
+      <div class="step reveal" data-d="2"><h3 data-i18n="s3.t"></h3><p data-i18n="s3.d"></p></div>
+      <div class="step reveal" data-d="3"><h3 data-i18n="s4.t"></h3><p data-i18n="s4.d"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. Hamkorlik (B2B) ============ -->
+<section class="section b2b" id="partners">
+  <svg class="pattern" width="100%" height="100%" aria-hidden="true"><rect width="100%" height="100%" fill="url(#girih)"/></svg>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="b2b.eyebrow"></span>
+      <h2 data-i18n="b2b.title"></h2>
+      <p data-i18n="b2b.lead"></p>
+    </div>
+    <div class="b2b-grid">
+      <div class="feat">
+        <div class="reveal"><span class="ic"><svg><use href="#i-box"/></svg></span><span><h3 data-i18n="b2b.f1.t"></h3><p data-i18n="b2b.f1.d"></p></span></div>
+        <div class="reveal" data-d="1"><span class="ic"><svg><use href="#i-user"/></svg></span><span><h3 data-i18n="b2b.f2.t"></h3><p data-i18n="b2b.f2.d"></p></span></div>
+        <div class="reveal" data-d="2"><span class="ic"><svg><use href="#i-doc"/></svg></span><span><h3 data-i18n="b2b.f3.t"></h3><p data-i18n="b2b.f3.d"></p></span></div>
+      </div>
+      <form class="form-card reveal" id="rfqForm" novalidate>
+        <h3 data-i18n="b2b.form"></h3>
+        <div class="fields">
+          <div class="field"><label for="f-company"><span data-i18n="b2b.company"></span> *</label><input id="f-company" name="company" required autocomplete="organization"></div>
+          <div class="field"><label for="f-country"><span data-i18n="b2b.country"></span> *</label><input id="f-country" name="country" required autocomplete="country-name"></div>
+          <div class="field"><label for="f-person"><span data-i18n="b2b.person"></span> *</label><input id="f-person" name="person" required autocomplete="name"></div>
+          <div class="field"><label for="f-contact"><span data-i18n="b2b.contact"></span> *</label><input id="f-contact" name="contact" required autocomplete="email"></div>
+          <div class="field full"><label for="f-products" data-i18n="b2b.products"></label><input id="f-products" name="products"></div>
+          <div class="field full"><label for="f-volume" data-i18n="b2b.volume"></label><input id="f-volume" name="volume"></div>
+          <div class="field full"><label for="f-msg" data-i18n="b2b.msg"></label><textarea id="f-msg" name="msg" rows="3"></textarea></div>
+        </div>
+        <div class="send-row" data-channels="rfq"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. Kutubxona (taklif) ============ -->
+<section class="section" id="library">
+  <div class="wrap">
+    <div class="lib-teaser reveal">
+      <svg class="mihrab" viewBox="0 0 180 220" aria-hidden="true">
+        <path d="M10 215V95a80 80 0 0 1 160 0v120" fill="#0F3D2E" stroke="url(#gGold)" stroke-width="2.5"/>
+        <path d="M30 215V100a60 60 0 0 1 120 0v115" fill="#082119" stroke="#C9A14A" stroke-width="1" opacity=".8"/>
+        <g class="lamp"><path d="M90 40v26" stroke="#C9A14A" stroke-width="1.5"/><path d="M78 66h24l-4 16H82z" fill="#E3C27A"/><circle cx="90" cy="88" r="24" fill="#F3D58C" opacity=".18"/></g>
+        <path d="M58 170h64v14H58z" fill="#165440" stroke="#C9A14A"/><path d="M62 170c10-12 22-12 28 0 6-12 18-12 28 0" fill="#FAF6EC" stroke="#C9A14A"/><path d="M90 158v12" stroke="#C9A14A"/>
+      </svg>
+      <div>
+        <span class="eyebrow" data-i18n="lib.eyebrow"></span>
+        <h2 data-i18n="lib.title"></h2>
+        <p data-i18n="lib.lead"></p>
+        <a class="btn btn-gold" href="kutubxona/"><span data-i18n="lib.enter"></span><span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Serial ============ -->
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="series reveal">
+      <div class="book">OTAMNING<br>O'GITLARI</div>
+      <div><h3 data-i18n="series.title"></h3><p data-i18n="series.d"></p></div>
+      <a class="btn btn-line" id="igBtn" href="#" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#i-insta"/></svg><span data-i18n="series.cta"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Aloqa ============ -->
+<section class="section band" id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="contact.eyebrow"></span>
+      <h2 data-i18n="contact.title"></h2>
+    </div>
+    <div class="contacts" id="contacts"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <svg class="skyline" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true"><path fill="#E3C27A" d="M0 160V120h80v-30c0-25 20-40 40-42 20 2 40 17 40 42v30h60V60h12l-6-14h18l-6 14h12v60h80V70h220v50h40c0-50 30-80 70-86 40 6 70 36 70 86h50V50l30-20v130zM1020 160V60l40 24v76zm60 0V90h60v70zm80 0V70q24-40 48 0v90zm70 0v-60h70v60z"/></svg>
+  <div class="wrap">
+    <a href="#home" class="brand"><svg><use href="#emblem"/></svg><span class="brand-name">RUSTEM<small>EXPO</small></span></a>
+    <div class="slogan" data-i18n="footer.slogan"></div>
+    <div>© <span id="yr"></span> RUSTEM Expo. <span data-i18n="footer.rights"></span></div>
+    <span class="ai-badge" data-i18n="ai.badge" hidden></span>
+  </div>
+</footer>
+
+<!-- ============ Telefon: pastki menyu ============ -->
+<nav class="tabbar" aria-label="Menu">
+  <a href="#home" data-tab="home"><svg><use href="#i-home"/></svg><span data-i18n="nav.home"></span></a>
+  <a href="#catalog" data-tab="catalog"><svg><use href="#i-grid"/></svg><span data-i18n="nav.catalog"></span></a>
+  <a href="#partners" data-tab="partners"><svg><use href="#i-hand"/></svg><span data-i18n="nav.partners"></span></a>
+  <a href="kutubxona/"><svg><use href="#i-book"/></svg><span data-i18n="nav.library"></span></a>
+  <button data-open="cart"><svg><use href="#i-bag"/></svg><span data-i18n="nav.cart"></span><span class="badge" data-badge="cart" data-n="0">0</span></button>
+</nav>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer-cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+  <div class="grab"></div>
+  <div class="drawer-head"><h3 id="cartTitle" data-i18n="cart.title"></h3><button class="icon-btn" data-close aria-label="×"><svg><use href="#i-x"/></svg></button></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+<aside class="drawer" id="drawer-fav" role="dialog" aria-modal="true" aria-labelledby="favTitle">
+  <div class="grab"></div>
+  <div class="drawer-head"><h3 id="favTitle" data-i18n="fav.title"></h3><button class="icon-btn" data-close aria-label="×"><svg><use href="#i-x"/></svg></button></div>
+  <div class="drawer-body" id="favBody"></div>
+  <div class="drawer-foot" id="favFoot"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/hero.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
