@@ -7,9 +7,9 @@
    ========================================================= */
 window.CONFIG = {
   telegram: "",          // masalan: "rustem_expo"  (@ belgisiz)
-  whatsapp: "",          // masalan: "998901234567" (faqat raqam)
-  phone: "",             // masalan: "+998 90 123 45 67"
-  email: "",             // masalan: "info@rustemexpo.com"
+  whatsapp: "998990669771", // faqat raqam
+  phone: "+998 99 066 97 71",
+  email: "rustam17x7770@mail.ru",
   instagram: "https://www.instagram.com/",
   address: { uz: "Manzil tez orada qo'shiladi", ru: "Адрес будет добавлен", en: "Address coming soon", tr: "Adres yakında eklenecek", ar: "سيُضاف العنوان قريبًا" },
   hours: "09:00–20:00",
