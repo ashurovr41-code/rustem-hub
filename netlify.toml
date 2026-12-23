@@ -1,0 +1,16 @@
+# RUSTEM Expo sayti — Netlify sozlamasi.
+# Sayt fayllari sayt/ papkasida; yig'ish (build) bosqichi yo'q.
+[build]
+  publish = "sayt"
+  command = ""
+
+[[headers]]
+  for = "/kutubxona/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
